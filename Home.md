@@ -1,1 +1,1 @@
-Welcome to the d7017e-project wiki!
+Welcome to the GPP (GPP is a Programming Project) wiki.
