@@ -1,0 +1,11 @@
+# Del 1 -- Förstudier
+## Grupp 1
+- Intervjua och sammanställa data - 13/9 senast.
+- Kontakta HPC, skicka ett mail där vi introduceras.
+## Grupp 2
+- Plattformer, teoristudier kring dessa
+- Bygg/välj demo för en plattform.
+## Grupp 3
+- Gamification, teoristudier
+
+## Samlad workshop sista veckan i september, preliminärt
