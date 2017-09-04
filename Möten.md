@@ -9,6 +9,9 @@
 * Enkla motivatorer, litteratur, kontakta Josef Hallberg och diskutera ämnet.
 * Workshop: Bjud in lärare, visa tekniken, spåna på vad som går att göra med tekniken. Visa upp fler exempel; ICPC, Khan Academy, nomp.se. Parnes och HPC vill nog vara med.
 * Prata med Jingsen för D12E, se över om det går att bygga för dynamiska websystem.
+* Hur mycket kunskap behövs för att använda verktyget? Kan vi underlätta för stressade lärare och ickeprogrammerare?
+* Prata med de lärare som redan är nämnda i projektet, de är redan införstådda, så det borde gå enkelt att få tag på.
+* Presentation på torsdag.
 
 ## 1/9 2017
 * Möte med Parnes 13:00, 4/9
