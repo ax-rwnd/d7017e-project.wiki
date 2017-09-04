@@ -1,0 +1,18 @@
+# Personmöten
+
+## Rekommenderade frågor
+* Har ni sett något liknande? För-/nackdelar? Tidigare gotchas?
+* Hur mycket tid vill du lägga ned på att skapa uppgifter?
+* Vad behöver du tillgängligt för att verktyget ska fungera?
+* Hur motiverar vi dig som utbildare?
+* Vad tror du behövs för att engagera studenter?
+
+# Josef Hallberg, Mjukvaruteknik
+
+# Fredrik Bengtsson, D9E (Nya studenter, nya programmerare)
+
+# Jingsen Chen, D12E (Codility?) (Vana studenter, vana programmerare)
+
+# Håkan Jonsson, Java (D11E?) (Nya studenter, nya programmerare)
+
+# Magnus Carlsson?, Introduktion till C (Vana studenter, nya programmerare) [Axel S. kollar]
