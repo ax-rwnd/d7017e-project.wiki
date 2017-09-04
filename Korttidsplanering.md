@@ -6,6 +6,7 @@
 - Plattformer, teoristudier kring dessa
 - Bygg/välj demo för en plattform.
 ## Grupp 3
-- Gamification, teoristudier (kolla in https://www.youtube.com/user/ExtraCreditz)
+- Gamification, teoristudier, mer av en formell studie
+- Undersök nuvarande applikationer (kolla in https://www.youtube.com/user/ExtraCreditz)
 
 ## Samlad workshop sista veckan i september, preliminärt
