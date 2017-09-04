@@ -9,10 +9,14 @@
 
 # Josef Hallberg, Mjukvaruteknik
 
-# Fredrik Bengtsson, D9E (Nya studenter, nya programmerare)
+# Fredrik Bengtsson, D9E
+(Nya studenter, nya programmerare)
 
-# Jingsen Chen, D12E (Codility?) (Vana studenter, vana programmerare)
+# Jingsen Chen, D12E (Codility?)
+(Vana studenter, vana programmerare)
 
-# Håkan Jonsson, Java (D11E?) (Nya studenter, nya programmerare)
+# Håkan Jonsson, Java (D11E?)
+(Nya studenter, nya programmerare)
 
-# Magnus Carlsson?, Introduktion till C (Vana studenter, nya programmerare) [Axel S. kollar]
+# Magnus Carlsson?, Introduktion till C [Axel S. kollar]
+(Vana studenter, nya programmerare)
