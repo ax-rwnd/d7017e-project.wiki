@@ -1,6 +1,8 @@
 # Del 1 -- Förstudier
+Deadline för detta, tisdag 12/9 13:00.
+
 ## Grupp 1
-- Intervjua och sammanställa data - 13/9 senast.
+- Intervjua och sammanställa data.
 - Kontakta HPC, skicka ett mail där vi introduceras.
 ## Grupp 2
 - Plattformer, teoristudier kring dessa
