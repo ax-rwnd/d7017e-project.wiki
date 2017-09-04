@@ -6,6 +6,9 @@
 * Fokus på olika riktningar av studier.
 * Vi tappar många studenter, en del är lite blyga, kan ett verktyg ta sig förbi detta.
 * Klass-mot-klass tävling, mattetävlingssida: nomp.se
+* Enkla motivatorer, litteratur, kontakta Josef Hallberg och diskutera ämnet.
+* Workshop: Bjud in lärare, visa tekniken, spåna på vad som går att göra med tekniken. Visa upp fler exempel; ICPC, Khan Academy, nomp.se. Parnes och HPC vill nog vara med.
+* Prata med Jingsen för D12E, se över om det går att bygga för dynamiska websystem.
 
 ## 1/9 2017
 * Möte med Parnes 13:00, 4/9
