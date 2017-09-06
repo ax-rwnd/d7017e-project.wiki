@@ -13,7 +13,7 @@
     * Vilka för- och nackdelar ser du?
     * Vilka tidigare fallgropar har du stött på inom ämnet?
 
-# Programmeringsspecifikt
+## Programmeringsspecifikt
 * Hur mycket tid vill du som utbildare lägga ned på att skapa uppgifter?
     * Hur mycket tid lägger du ned på att utveckla 'vanliga' uppgifter?
 * Vad behöver du tillgängligt för att verktyget ska fungera?
