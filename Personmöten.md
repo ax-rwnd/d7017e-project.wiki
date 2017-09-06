@@ -1,6 +1,8 @@
 # Personmöten
 
 ## Rekommenderade frågor
+* Är du bekant med gamification?
+    * Hur kom du in på gamification?
 * Har ni sett något liknande? För-/nackdelar? Tidigare gotchas?
 * Hur mycket tid vill du lägga ned på att skapa uppgifter?
 * Vad behöver du tillgängligt för att verktyget ska fungera?
