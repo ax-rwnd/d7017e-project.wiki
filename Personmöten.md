@@ -1,13 +1,24 @@
 # Personmöten
 
-## Rekommenderade frågor
+## Allmänna frågor
+* Finner du att elever uppskattar e-verktyg?
+    * Vilka verktyg tror du behövs för att engagera studenter?
+* Ett stort problem (åtmistone på datateknik) är att många studenter är blyga och inte vågar fråga; Tror du att e-verktyg i en klassrumsmiljö kan underlätta detta, exempelvis anonymiserade tjänster för feedback-response?
+* Upplever du att det finns olika 'typer' av studenter som svarar på olika former av motivation?
+    * Om så, vilka trender har du sett hos studenterna?
+    * Tror du att det går att nå fler studenter genom att på olika sätt rikta e-verktygen?
+
 * Är du bekant med gamification?
-    * Hur kom du in på gamification?
-* Har ni sett något liknande? För-/nackdelar? Tidigare gotchas?
-* Hur mycket tid vill du lägga ned på att skapa uppgifter?
+    * Hur kom du in på det?
+    * Vilka för- och nackdelar ser du?
+    * Vilka tidigare fallgropar har du stött på inom ämnet?
+
+# Programmeringsspecifikt
+* Hur mycket tid vill du som utbildare lägga ned på att skapa uppgifter?
+    * Hur mycket tid lägger du ned på att utveckla 'vanliga' uppgifter?
 * Vad behöver du tillgängligt för att verktyget ska fungera?
+    * Vilka svårigheter ser du i att använda ett verktyg som ex. tech.io?
 * Hur motiverar vi dig som utbildare?
-* Vad tror du behövs för att engagera studenter?
 * Vad hade /du/ tänkt på om du skulle bygga något liknande?
 
 # Josef Hallberg, Mjukvaruteknik
@@ -29,3 +40,8 @@
 (Vana studenter, nya programmerare)
 
 # Erik Elfgren!
+* Varför valde du att göra ett system för assignments?
+* Har du sett någon förbättring på resultaten?
+* Finner du att fler studenter vågar kontakta dig gällande uppgifter och frågor som de inte förstår än innan systemet utvecklades?
+* Har du varit med om att studenter jämför sina poäng till den grad att det blir en tävling?
+    * Om så, har det uppstått situationer där elever uttryckt att de känt sig osäkra eller mindre motiverade över sina prestationer?
