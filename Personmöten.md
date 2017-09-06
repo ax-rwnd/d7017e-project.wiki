@@ -15,7 +15,7 @@
 # Jingsen Chen, D12E (Codility?)
 (Vana studenter, vana programmerare)
 
-# Håkan Jonsson, Java (D11E?)
+<del># Håkan Jonsson, Java (D11E?)<del>
 (Nya studenter, nya programmerare)
 
 # Magnus Carlsson?, Introduktion till C [Axel S. kollar]
