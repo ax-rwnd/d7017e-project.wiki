@@ -33,6 +33,26 @@ korta steg,
 
 Välj din egna nivå/svårighetsgrad
 
+## Workshop
+bjud in rätt personer
+finns personer som är negativa
+bjud in personer som brinner för ämnet 
+
+Anna-Karin Lindqvist
+anna-karin.lindqvist@ltu.se
+
+Bestäm vad vi vill få ut
+fridiskussioner, 
+bygg en persona
+
+flera workshops, en för att bolla idéer, en för att få feedback
+ta med material
+
+Bestäm tid, hur lång tid kommer det ta?
+
+bra personer styr upp själv
+
+Skissa mycket, föreslå hur det ska se ut
 
 
 
