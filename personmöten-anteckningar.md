@@ -40,6 +40,7 @@ bjud in personer som brinner för ämnet
 
 Anna-Karin Lindqvist
 anna-karin.lindqvist@ltu.se
+Jobbat med gameification, lärar projekt, lärarelever lär ut till lägre årskurser. (år 3 lär ut för år 2)
 
 Bestäm vad vi vill få ut
 fridiskussioner, 
@@ -55,6 +56,13 @@ bra personer styr upp själv
 Skissa mycket, föreslå hur det ska se ut
 
 
-
-
+## Sammanfattning
+vad är en lämplig morot för universitetsstudenter?
+Hur kan vi anpassa ett system för att få med så många som möjligt?
+Hur vi än gör, så kommer vi inte få med alla.
+Gemensam progress är något viktigt.
+Inga poäng/badges, tävling ska ske i större grupper om ens alls.
+sätt rimliga mål, börja enkelt, omöjliga mål är demoraliserande
+Olika svårighetsgrader/nivåer, för svåra uppgifter för nybörjare är demoraliserande, för lätta uppgifter för mer erfarna programmerare
+optional tävlingsläge? utanför obligatoriska uppgifter? 
 
