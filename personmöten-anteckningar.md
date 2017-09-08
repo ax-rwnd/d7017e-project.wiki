@@ -94,14 +94,21 @@ optional tävlingsläge? utanför obligatoriska uppgifter?
 
 ## Sammanfattning
 Ett gäng industriella ekonomer hade gjort en rapport på spelifiering ur en marknadssynpunkt, en rapport kommer eventuellt.
+
 Elfgrens system är mest en förlängning av fronters självrättningssystem, men har sedan växt sig förbi detta och siktar nu på att engagera studenter genom spelifiering.
+
 Fokus är inte att göra ett faktiskt spel, det går inte att göra då folk väljer när de vill göra det och folk blir less. Men framförallt är det ett mer engagerande 'kul' än ett lättsamt avslappnande kul.
 Att lösa moment på deadline hjälper folk att hålla sig i fas, men är dessutom ett essentiellt element i spel. Går det att göra deadlines roligare?
+
 Systemet som utvecklats uppmuntrar till diskussion, men det finns även en gräns till hur mycket det går att använda som examination. Det kan vara en tanke att skilja på uppgifter som examination och övning, men det spelar in en hel del på hur mycket tid examinatorn har att göra uppfifter.
+
 Resultaten har blivit _mycket_ bättre; från 65% till 90%, bara att nå 90% är väldigt bra. Väldigt många mindre motiverade har tagit sig igenom kursen m.h.a. systemet. De som bara anmäler sig till kursen utan att delta kommer såklart inte tjäna på det.
+
 Systemet applicerar metoden med små steg, du behöver inte klara alla nivåer, utan det är bra om du gör det du klarar av. Sedan lockas många till att fortsätta då de väl kommit igång och de börjar känna ett självförverkligande.
 Finns det en poäng att visa övergripande statistik, ex. korrelationen godkänd tenta--systemdeltagande? Är det att sätta uppgifterna i en kontext?
+
 Vad får obligatoriska uppgifter för effekt? Kan vara värt att utreda.
 Grupptävling uppskattas av cirka 30%, de består utav tävlingar mellan grupper och det går att se medeldeltagande och medelpoäng.
+
 Bäst resultat och bäst deltagande kan visas upp som morot för andra, eventuellt?
 Presentation av problem blir lidande av statiska system, det finns workarounds men inget perfekt. Går detta att lösa i projektet?
