@@ -45,6 +45,9 @@
 
 # Jingsen Chen, D12E
 (Vana studenter, vana programmerare)
+* Hur ser det ut med motivationen? Är alla motiverade, eller finns det någon/några grupper som behöver mer hjälp?
+* Algoritmer är ganska nytt ämne för de flesta som går D12E, vad tror du är det bästa sättet att inleda 'algorithmtänk' på?
+    * Du brukar visa exempel på föreläsningar, skulle du kunna tjäna på att be folk kolla igenom kortare exempel innan och göra ett mindre deltagande på föreläsning?
 
 <del># Håkan Jonsson, Java (D11E?)</del>
 <del>(Nya studenter, nya programmerare)</del>
