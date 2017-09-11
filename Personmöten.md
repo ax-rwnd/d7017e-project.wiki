@@ -29,15 +29,17 @@
 
 # Fredrik Bengtsson, D9E
 (Nya studenter, nya programmerare)
+## Nya studenter
+* Hur stor andel av data kontra andel av industriell ekonomi är det som går klart kursen?
+    * Om det finns statistik; hur stor andel av eleverna är det som hoppar av kontra låter kursen ligga?
 
-# Jingsen Chen, D12E (Codility?)
+## Förslag på labar
+
+# Jingsen Chen, D12E
 (Vana studenter, vana programmerare)
 
 <del># Håkan Jonsson, Java (D11E?)</del>
 <del>(Nya studenter, nya programmerare)</del>
-
-# Magnus Carlsson?, Introduktion till C [Axel S. kollar]
-(Vana studenter, nya programmerare)
 
 # Erik Elfgren!
 * Varför valde du att göra ett system för assignments?
