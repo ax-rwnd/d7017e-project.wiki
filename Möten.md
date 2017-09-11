@@ -41,11 +41,11 @@ Grupp 1 intervju
   * Eller om ett system som motiverar till att göra fler uppgifter
 
 Grupp 2 
-*Verkar som att det inte finns många andra vettiga lösningar än tech IO.
-*Diskussioner fortsätter med playgrounds om open source, API eller liknande som kan användas för oss som vi kan jobba vidare med.
+* Verkar som att det inte finns många andra vettiga lösningar än tech IO.
+* Diskussioner fortsätter med playgrounds om open source, API eller liknande som kan användas för oss som vi kan jobba vidare med.
 
 Grupp 3 - teori
-*Man får poäng varje gång man löser en uppgift, istället för att köra med %. Kan vara demotiverande att utgå från 100% och se hur mycket man förlorar.
+* Man får poäng varje gång man löser en uppgift, istället för att köra med %. Kan vara demotiverande att utgå från 100% och se hur mycket man förlorar.
 Saker att tänka på:
   *Ge belöningar: Kan påverka hur mycket motivering man har när man inte har belöningar i ett senare stadie.
 
