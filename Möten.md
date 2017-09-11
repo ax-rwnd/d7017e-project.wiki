@@ -47,7 +47,7 @@ Grupp 2
 Grupp 3 - teori
 *Man får poäng varje gång man löser en uppgift, istället för att köra med %. Kan vara demotiverande att utgå från 100% och se hur mycket man förlorar.
 Saker att tänka på:
-*Ge belöningar: Kan påverka hur mycket motivering man har när man inte har belöningar i ett senare stadie i livet.
+  *Ge belöningar: Kan påverka hur mycket motivering man har när man inte har belöningar i ett senare stadie.
 
 * Ses imorgon (tisdag 12:e) sammanställa allt och målet är att komma fram till en gemensam bild av vad vi vill ha som slutprodukt.
 
