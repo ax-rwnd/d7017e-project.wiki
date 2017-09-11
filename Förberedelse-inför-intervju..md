@@ -39,7 +39,9 @@
     * Har ni några tips på hur frågor kan formuleras?
 
 ## Förslag på labar
-
+* Flipped classroom
+    * Separat eller i grupp?
+    * Komplement till föreläsningar, eller enklare automation av lab?
 
 # Jingsen Chen, D12E
 (Vana studenter, vana programmerare)
