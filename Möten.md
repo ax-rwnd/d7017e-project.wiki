@@ -37,8 +37,8 @@ Grupp 1 intervju
 * Små steg på uppgifter och labbar istället för större projekt.
 *Det gjordes ett experiment på porsöskolan för årskurs 4 där elever skulle bli mer motiverade på idrottslektionen. Konceptet var att ha ett gemensamt mål.
 * Vi måste fundera på om:
-** Vill vi ha ett system som är “roligt”
-** Eller om ett system som motiverar till att göra fler uppgifter
+..* Vill vi ha ett system som är “roligt”
+..* Eller om ett system som motiverar till att göra fler uppgifter
 
 Grupp 2 
 *Verkar som att det inte finns många andra vettiga lösningar än tech IO.
