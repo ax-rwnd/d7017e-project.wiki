@@ -32,6 +32,9 @@
 ## Nya studenter
 * Hur stor andel av data kontra andel av industriell ekonomi är det som går klart kursen?
     * Om det finns statistik; hur stor andel av eleverna är det som hoppar av kontra låter kursen ligga?
+* Vi vill bygga ett instant feedback system, hur funkar feedback med handledare?
+    * Hur funkar handledarsystemet med blyga personer?
+    * Har ni några tips på hur frågor kan formuleras?
 
 ## Förslag på labar
 
