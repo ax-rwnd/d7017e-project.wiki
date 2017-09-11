@@ -29,6 +29,8 @@
 
 # Fredrik Bengtsson, D9E
 (Nya studenter, nya programmerare)
+* Skulle du hellre vilja ha ett rent komplement till utbildningen, eller en enklare automation av labarna?
+
 ## Nya studenter
 * Hur stor andel av data kontra andel av industriell ekonomi är det som går klart kursen?
     * Om det finns statistik; hur stor andel av eleverna är det som hoppar av kontra låter kursen ligga?
@@ -37,6 +39,7 @@
     * Har ni några tips på hur frågor kan formuleras?
 
 ## Förslag på labar
+
 
 # Jingsen Chen, D12E
 (Vana studenter, vana programmerare)
