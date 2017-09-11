@@ -49,7 +49,7 @@
 * Hur ser det ut med motivationen? Är alla motiverade, eller finns det någon/några grupper som behöver mer hjälp?
 * Algoritmer är ganska nytt ämne för de flesta som går D12E, vad tror du är det bästa sättet att inleda 'algorithmtänk' på?
     * Du brukar visa exempel på föreläsningar, skulle du kunna tjäna på att be studenterna arbeta igenom uppgifter på ett e-verktyg innan och göra ett mindre deltagande på föreläsning?
-    * Om det fanns ett verktyg som kunde blottlägga effektiviteten av olika codepaths, skulle det vara intressant att visa studenterna de detailjerna, eller vote det att ge bort för mycket?
+    * Om det fanns ett verktyg som kunde blottlägga effektiviteten av olika codepaths, skulle det vara intressant att visa studenterna de detailjerna, eller vore det att ge bort för mycket?
     * (Ett moment där studenter markerar komplexitet av kodvägar och sedan får facit?)
 * Om du skulle få beställa ett verktyg för din kurs, hur skulle det se ut?
 
