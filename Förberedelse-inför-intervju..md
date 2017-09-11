@@ -30,6 +30,7 @@
 # Fredrik Bengtsson, D9E
 (Nya studenter, nya programmerare)
 * Skulle du hellre vilja ha ett rent komplement till utbildningen, eller en enklare automation av labarna?
+* Om du skulle få beställa ett verktyg för din kurs, hur skulle det se ut?
 
 ## Nya studenter
 * Hur stor andel av data kontra andel av industriell ekonomi är det som går klart kursen?
@@ -50,6 +51,7 @@
     * Du brukar visa exempel på föreläsningar, skulle du kunna tjäna på att be studenterna arbeta igenom uppgifter på ett e-verktyg innan och göra ett mindre deltagande på föreläsning?
     * Om det fanns ett verktyg som kunde blottlägga effektiviteten av olika codepaths, skulle det vara intressant att visa studenterna de detailjerna, eller vote det att ge bort för mycket?
     * (Ett moment där studenter markerar komplexitet av kodvägar och sedan får facit?)
+* Om du skulle få beställa ett verktyg för din kurs, hur skulle det se ut?
 
 <del># Håkan Jonsson, Java (D11E?)</del>
 <del>(Nya studenter, nya programmerare)</del>
