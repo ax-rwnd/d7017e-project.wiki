@@ -24,3 +24,30 @@
 * Visa prototyp tidigt för elever?
 
 * Continuous deployment!
+
+##11/9 2017
+* Möten skall hållas måndagar 10.15 framöver
+
+Grupp 1 intervju
+* Gått bra, med intervjuer. Skall ha möten med Jingsen och Fredrik framöver.
+* Finns flera typer av studenter, går inte att få med alla på spelifieringsbiten. 
+* Viktigt att tänka på: Inte invidiv-system, utan grupper som tävlar mot varandra tycks motivera studenter bättre.
+* Förslag där elever i introduktionskursen får jobba med en modul i ett större program för att få bättre uppfattning av hur programmering appliceras.
+* Skillnad på “spelnöje” och “spelifiering för att motivera plugg”.
+* Små steg på uppgifter och labbar istället för större projekt.
+*Det gjordes ett experiment på porsöskolan för årskurs 4 där elever skulle bli mer motiverade på idrottslektionen. Konceptet var att ha ett gemensamt mål.
+Vi måste fundera på om:
+*Vill vi ha ett system som är “roligt”
+*Eller om ett system som motiverar till att göra fler uppgifter
+
+Grupp 2 
+*Verkar som att det inte finns många andra vettiga lösningar än tech IO.
+*Diskussioner fortsätter med playgrounds om open source, API eller liknande som kan användas för oss som vi kan jobba vidare med.
+
+Grupp 3 - teori
+*Man får poäng varje gång man löser en uppgift, istället för att köra med %. Kan vara demotiverande att utgå från 100% och se hur mycket man förlorar.
+Saker att tänka på:
+*Ge belöningar: Kan påverka hur mycket motivering man har när man inte har belöningar i ett senare stadie i livet.
+
+* Ses imorgon (tisdag 12:e) sammanställa allt och målet är att komma fram till en gemensam bild av vad vi vill ha som slutprodukt.
+
