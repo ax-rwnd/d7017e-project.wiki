@@ -25,7 +25,7 @@
 
 * Continuous deployment!
 
-##11/9 2017
+## 11/9 2017
 * Möten skall hållas måndagar 10.15 framöver
 
 Grupp 1 intervju
