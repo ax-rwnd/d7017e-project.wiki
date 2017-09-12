@@ -12,6 +12,10 @@ Progress
 * Stora siffror är bra, längre bort från "100%" om möjligt, kan ha positiv psykologisk effekt.
 * Bonus för överprestering? Inga måsten.
 
+Freedom
+* Välja mellan frivilliga uppgifter.
+* Ha möjlighet att göra om en uppgift flera gånger.
+
 Game mechanics
 * Chans?
 * Dueller?
