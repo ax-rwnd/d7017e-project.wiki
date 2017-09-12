@@ -120,3 +120,19 @@ Presentation av problem blir lidande av statiska system, det finns workarounds m
 * Att skriva 'bra' mjukvara är inte samma som att lära sig programmera.
 * Skript som testar lab 2, endast funktionalitet.
 * För att skriva ett skript till lab 2 har tagit ca 2h. Inte så mycket personalplanering, utan mer konkret dag-till-dag.
+* Med mer struktur blir diskussionen blir mindre meningsfull, men för de som fattat minst är det nog bra med struktur.
+* Innehållet är bra, men uppgiften kan justeras
+* Delade labbmoment är nog riktigt bra, men väldigt svårt att designa.
+    * Fantasin brister!
+    * Tekniska detaljer försvinner lätt.
+        * Verktyg på semantisk nivå - grundläggande konstrukts som ska finnas med
+        * Skriv uppgift först, linter som kollar om alla detailjer är med och sedan bygga uppgift därifrån
+        * Eventuellt mot slutet
+* Flipped classroom (A3017/A3019)
+    * Interaktiv kursmiljö?
+    * Lite uppgift --> Mycket interaktivitet
+    * Uppdelning av hemuppgifter kan vara bra att köra genom peer-review
+    * Envägs anonymitet/peer review
+    * Rekommenderade uppgifter som aggregeras till data som visar vad som lärts in
+        * Visa snabbare vad som lärts in
+        * Obligatoriskt, del av kursen rekommenderat -> olika nivåer av deltagande
