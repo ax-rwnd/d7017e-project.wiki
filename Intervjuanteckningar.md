@@ -139,4 +139,8 @@ Presentation av problem blir lidande av statiska system, det finns workarounds m
         * I labbarna kanske det är mer öppet, medan de rekommenderade uppgifterna är styrande
     * Spelifiering
         * Det är sällan en fattar helt fel, går det att anonymisera frågor bara?
-        *
+        * Examinationen nu görs på 'fel sätt', i vanliga fall testas en viss kunskap efter en viss gräns, här testas bara en del fast överlag
+        * Svårare uppgifter kan ge underlag till högre betyg, små uppgifter får igång en
+        * Påbyggande labar där det blir svårare och svårare -> högre betyg i labkursen
+        * Det finns många fall där det uppmuntrar till "fusk"
+        * Risk för "mönstermatchning", 30% är en ren gissning, det händer nog överallt
