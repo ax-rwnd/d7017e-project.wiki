@@ -136,3 +136,7 @@ Presentation av problem blir lidande av statiska system, det finns workarounds m
     * Rekommenderade uppgifter som aggregeras till data som visar vad som lärts in
         * Visa snabbare vad som lärts in
         * Obligatoriskt, del av kursen rekommenderat -> olika nivåer av deltagande
+        * I labbarna kanske det är mer öppet, medan de rekommenderade uppgifterna är styrande
+    * Spelifiering
+        * Det är sällan en fattar helt fel, går det att anonymisera frågor bara?
+        *
