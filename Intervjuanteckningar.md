@@ -120,6 +120,8 @@ Presentation av problem blir lidande av statiska system, det finns workarounds m
 * Att skriva 'bra' mjukvara är inte samma som att lära sig programmera.
 * Skript som testar lab 2, endast funktionalitet.
 * För att skriva ett skript till lab 2 har tagit ca 2h. Inte så mycket personalplanering, utan mer konkret dag-till-dag.
+    * Det finns (faktiskt) ganska mycket tid för kurser som är stora som dessa
+    * I praktiken lär det ta åtminstone 100h, för att göra om kursen
 * Med mer struktur blir diskussionen blir mindre meningsfull, men för de som fattat minst är det nog bra med struktur.
 * Innehållet är bra, men uppgiften kan justeras
 * Delade labbmoment är nog riktigt bra, men väldigt svårt att designa.
@@ -143,4 +145,14 @@ Presentation av problem blir lidande av statiska system, det finns workarounds m
         * Svårare uppgifter kan ge underlag till högre betyg, små uppgifter får igång en
         * Påbyggande labar där det blir svårare och svårare -> högre betyg i labkursen
         * Det finns många fall där det uppmuntrar till "fusk"
-        * Risk för "mönstermatchning", 30% är en ren gissning, det händer nog överallt
+    * Risk för "mönstermatchning", 30% är en ren gissning, det händer nog överallt
+* Metaspelifiering
+    * Deklarativa språk är den enda han gjort själv
+    * Det roligaste är nog i början när man tittar på hela ämnet, val av kurslitteratur
+    * Strukturen i kursen
+    * Hårdarbetet som föreläsningsslides är inte särskilt kul, men måste göras
+    * Egentligen skulle examinatorn kanske gå igenom materialet igen efter ett par kursgångar
+* Går det att arbeta med deadlines?
+    * Många små uppgifter med deadlines där missad deadline -> poängavdrag
+    * Rättas långsamt om den inte lämnas in i tid
+    * Bonuspoäng på deadline verkar vara en dålig idé, kommunicerar ofta att deadline inte behöver följas
