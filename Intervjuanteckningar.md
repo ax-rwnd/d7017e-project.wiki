@@ -157,3 +157,4 @@ Presentation av problem blir lidande av statiska system, det finns workarounds m
     * Rättas långsamt om den inte lämnas in i tid
     * Bonuspoäng på deadline verkar vara en dålig idé, kommunicerar ofta att deadline inte behöver följas
     * Noggrann avvägning, men småuppgifter som kan skjuta fram deadlines, risk för överlåning
+        * Vissa elever behöver mer tid, andra elever behöver en känga för att komma igång
