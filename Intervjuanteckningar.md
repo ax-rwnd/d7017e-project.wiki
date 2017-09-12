@@ -112,3 +112,11 @@ Grupptävling uppskattas av cirka 30%, de består utav tävlingar mellan grupper
 
 Bäst resultat och bäst deltagande kan visas upp som morot för andra, eventuellt?
 Presentation av problem blir lidande av statiska system, det finns workarounds men inget perfekt. Går detta att lösa i projektet?
+
+# Fredrik Bengtsson
+* Pythonkursen är ganska traditionell.
+* Labarna är små program som fungerar och är välskriven.
+* Handledare granskar uppgifter, vilket i sig kräver viss kunskap.
+* Att skriva 'bra' mjukvara är inte samma som att lära sig programmera.
+* Skript som testar lab 2, endast funktionalitet.
+* För att skriva ett skript till lab 2 har tagit ca 2h. Inte så mycket personalplanering, utan mer konkret dag-till-dag.
