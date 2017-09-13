@@ -152,18 +152,18 @@ Presentation av problem blir lidande av statiska system, det finns workarounds m
         * Mönstermatchning = titta på kod och försök kopiera in efter ett mönster
     * När har en förstått uppgiften?
         * Något som liknar socractic?
-        * 
+        * Det är lika enkelt för det som inte bryr sig att klicka bort.
 * Metaspelifiering
     * Deklarativa språk är den enda han gjort själv
     * Det roligaste är nog i början när man tittar på hela ämnet, val av kurslitteratur
-    * Strukturen i kursen
-    * Hårdarbetet som föreläsningsslides är inte särskilt kul, men måste göras
-    * Egentligen skulle examinatorn kanske gå igenom materialet igen efter ett par kursgångar
+    * Strukturen i kursen är intressant
+    * Hårdarbetet som föreläsningsslides är inte särskilt kul, men måste göras, går det göra något åt?
+    * Egentligen skulle examinatorn kanske gå igenom materialet igen efter ett par kursgångar, kan det designas in i verktyget?
 * Går det att arbeta med deadlines?
     * Många små uppgifter med deadlines där missad deadline -> poängavdrag
-    * Rättas långsamt om den inte lämnas in i tid
+    * Rättas långsamt om den inte lämnas in i tid (nuvarande)
     * Bonuspoäng på deadline verkar vara en dålig idé, kommunicerar ofta att deadline inte behöver följas
-    * Noggrann avvägning, men småuppgifter som kan skjuta fram deadlines, risk för överlåning
+    * Noggrann avvägning, men småuppgifter som kan skjuta fram deadlines, risk för överlåning av tid
         * Vissa elever behöver mer tid, andra elever behöver en känga för att komma igång
 
 # Jingsen 
