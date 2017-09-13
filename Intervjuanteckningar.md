@@ -168,23 +168,30 @@ Presentation av problem blir lidande av statiska system, det finns workarounds m
     * Service i cloud, lättvikt, enkelt att installera
 
 * Motivation
+    * Sätt allting i kontext!
     * Tappar man intresset/ser inte poängen med kursen > förlorar motivation
     * Jämföra performance av program/tävla mot andra (standard) algoritmer.
     * Ge kontext genom att dela ut uppgifter vid slutet av föreläsningar
-    * Det kan behövas ett verktyg för att konkret demonstrera skillnaderna
+    * Det kan behövas ett verktyg för att konkret demonstrera skillnaderna (ex. grafer)
     
-* viktigt, testing, jämföra inte bara när den är klar, utan också i mitten (status)
-* peer review, bra, vet inte vem du reviewar, men du vet vem som reviewar din kod
-* lättvikt, inte svårt att starta
-* skicka in anonyma frågor,
-* townhall meetings (google), för föreläsning, ta upp framröstade frågor i paus
-* anonymt för andra elever, men inte för lärare
+* Jämför inte bara programmen när de är klara, utan också i mitten (status)
+    * Tillåt utformning av 'checkpoint' variabler som kan analyseras specifikt
+
+* Anonyma frågor i undervisningen
+    * Peer review, bra, vet inte vem du reviewar, men du vet vem som reviewar din kod
+    * FC, se föreläsning först hantera frågor sen går också
+    * Det är få som gör det, litet deltagande
+    * Väldigt enkelt att sätta upp, enkelt att använda, webbsida!
+    * Ungefär som town-hall grejen, fråga Parnes om hur det ser ut.
+    * Abusehantering måste lösas snyggt, personangrepp är oundvikliga
+    * Anonymt mellan elever, men synligt för läraren
 
 * Uppdatera kurs
-      * baserat på hur kursen gick förra året
-      * 3 dagar att förbereda en föreläsning from scratch
-      * Kan ta tid första gången, beror på hur bra systemet är, kan förbättras vid senare tillfällen 
-      * förbättring ska inte ta speciellt lång tid.
+    * baserat på hur kursen gick förra året
+    * 3 dagar att förbereda en föreläsning from scratch
+    * Kan ta tid första gången, beror på hur bra systemet är, kan förbättras vid senare tillfällen 
+    * förbättring ska inte ta speciellt lång tid.
+    * När Håkan gjorde sina FC-föreläsningar tog det ~300-400%
 
 * få program, lätt att byta mellan under föreläsning, länka mellan, kompakt system
 * små steg, testing av olika steg,
