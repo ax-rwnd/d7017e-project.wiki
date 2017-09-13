@@ -160,11 +160,19 @@ Presentation av problem blir lidande av statiska system, det finns workarounds m
         * Vissa elever behöver mer tid, andra elever behöver en känga för att komma igång
 
 # Jingsen 
-* "flipped classroom"? lab föreläsning, ge uppgift, ge tid att lösa, gå igenom lösning, komplicerat  
-* bra för lägre årskurser, behövs inte för högre årskurser 
-* service i cloud, lättvikt, enkelt att installera
-* Tappar man intresset/ser inte poängen med kursen > förlorar motivation
-* jämföra performance av program/ tävla mot andra?
+* Flipped classroom-liknande lab föreläsning, där det går att ge uppgift som ska lösas på tid att lösa, som följs av genomgång
+    * Ofta komplicerat både för studenter och lärare
+    * Vore kul att kunna integrera flera moment direkt i genomgången
+    * Något som liknar jupyter
+    * Bra för lägre årskurser, behövs inte lika mycket för högre årskurser 
+    * Service i cloud, lättvikt, enkelt att installera
+
+* Motivation
+    * Tappar man intresset/ser inte poängen med kursen > förlorar motivation
+    * Jämföra performance av program/tävla mot andra (standard) algoritmer.
+    * Ge kontext genom att dela ut uppgifter vid slutet av föreläsningar
+    * Det kan behövas ett verktyg för att konkret demonstrera skillnaderna
+    
 * viktigt, testing, jämföra inte bara när den är klar, utan också i mitten (status)
 * peer review, bra, vet inte vem du reviewar, men du vet vem som reviewar din kod
 * lättvikt, inte svårt att starta
