@@ -163,7 +163,7 @@ Presentation av problem blir lidande av statiska system, det finns workarounds m
 * Flipped classroom-liknande lab föreläsning, där det går att ge uppgift som ska lösas på tid att lösa, som följs av genomgång
     * Ofta komplicerat både för studenter och lärare
     * Vore kul att kunna integrera flera moment direkt i genomgången
-    * Något som liknar jupyter
+    * Något som liknar jupyter, enklare att visa fler olika saker
     * Bra för lägre årskurser, behövs inte lika mycket för högre årskurser 
     * Service i cloud, lättvikt, enkelt att installera
 
@@ -187,14 +187,19 @@ Presentation av problem blir lidande av statiska system, det finns workarounds m
     * Anonymt mellan elever, men synligt för läraren
 
 * Uppdatera kurs
-    * baserat på hur kursen gick förra året
+    * Baserat på hur kursen gick förra året
     * 3 dagar att förbereda en föreläsning from scratch
     * Kan ta tid första gången, beror på hur bra systemet är, kan förbättras vid senare tillfällen 
-    * förbättring ska inte ta speciellt lång tid.
+    * Förbättring ska inte ta speciellt lång tid.
     * När Håkan gjorde sina FC-föreläsningar tog det ~300-400%
 
-* få program, lätt att byta mellan under föreläsning, länka mellan, kompakt system
-* små steg, testing av olika steg,
+* Små vs. Större trappsteg
+    * Små steg föreddras oftast med testning av olika slag, förenklar förmodligen 'checkpoints'
+    * Går enklare att se om delar av labar är godkända
+    * Målet med labarna är översättningen teori -> program
+    * Interaktiva steg kan absolute byta ut labarna
 
-* försökt men misslyckats, prata om vad som kommer på nästa föreläsning, övning som ska göras
-* endast 1-2 personer gjorde/läste på inför föreläsningen
+* Prata om vad som kommer på nästa föreläsning, innan den hålls
+    * Uppmuntra till självstudier
+    * Svårt med tråkiga verktyg, ex. böcker
+    * Endast 1-2 personer gjorde/läste på inför föreläsningen
