@@ -158,3 +158,28 @@ Presentation av problem blir lidande av statiska system, det finns workarounds m
     * Bonuspoäng på deadline verkar vara en dålig idé, kommunicerar ofta att deadline inte behöver följas
     * Noggrann avvägning, men småuppgifter som kan skjuta fram deadlines, risk för överlåning
         * Vissa elever behöver mer tid, andra elever behöver en känga för att komma igång
+
+# Jingsen 
+* "flipped classroom"? lab föreläsning, ge uppgift, ge tid att lösa, gå igenom lösning, komplicerat  
+* bra för lägre årskurser, behövs inte för högre årskurser 
+* service i cloud, lättvikt, enkelt att installera
+* Tappar man intresset/ser inte poängen med kursen > förlorar motivation
+* jämföra performance av program/ tävla mot andra?
+* viktigt, testing, jämföra inte bara när den är klar, utan också i mitten (status)
+* peer review, bra, vet inte vem du reviewar, men du vet vem som reviewar din kod
+* lättvikt, inte svårt att starta
+* skicka in anonyma frågor,
+* townhall meetings (google), för föreläsning, ta upp framröstade frågor i paus
+* anonymt för andra elever, men inte för lärare
+
+* Uppdatera kurs
+      * baserat på hur kursen gick förra året
+      * 3 dagar att förbereda en föreläsning from scratch
+      * Kan ta tid första gången, beror på hur bra systemet är, kan förbättras vid senare tillfällen 
+      * förbättring ska inte ta speciellt lång tid.
+
+* få program, lätt att byta mellan under föreläsning, länka mellan, kompakt system
+* små steg, testing av olika steg,
+
+* försökt men misslyckats, prata om vad som kommer på nästa föreläsning, övning som ska göras
+* endast 1-2 personer gjorde/läste på inför föreläsningen
