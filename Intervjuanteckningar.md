@@ -115,37 +115,44 @@ Presentation av problem blir lidande av statiska system, det finns workarounds m
 
 # Fredrik Bengtsson
 * Pythonkursen är ganska traditionell.
-* Labarna är små program som fungerar och är välskriven.
+* Labarna ska vara små program som fungerar och är välskrivna för _din_ nivå.
 * Handledare granskar uppgifter, vilket i sig kräver viss kunskap.
 * Att skriva 'bra' mjukvara är inte samma som att lära sig programmera.
 * Skript som testar lab 2, endast funktionalitet.
 * För att skriva ett skript till lab 2 har tagit ca 2h. Inte så mycket personalplanering, utan mer konkret dag-till-dag.
     * Det finns (faktiskt) ganska mycket tid för kurser som är stora som dessa
     * I praktiken lär det ta åtminstone 100h, för att göra om kursen
-* Med mer struktur blir diskussionen blir mindre meningsfull, men för de som fattat minst är det nog bra med struktur.
+* Mer strukturerad lab ger labsvar som är lättare att förstå men med mer struktur blir diskussionen blir mindre meningsfull.
+    * För de som fattat minst är det nog bra med struktur.
 * Innehållet är bra, men uppgiften kan justeras
 * Delade labbmoment är nog riktigt bra, men väldigt svårt att designa.
     * Fantasin brister!
     * Tekniska detaljer försvinner lätt.
-        * Verktyg på semantisk nivå - grundläggande konstrukts som ska finnas med
+        * Verktyg på semantisk nivå - grundläggande konstrukter som ska finnas med
         * Skriv uppgift först, linter som kollar om alla detailjer är med och sedan bygga uppgift därifrån
-        * Eventuellt mot slutet
+        * Eventuellt mot slutet...?
+
 * Flipped classroom (A3017/A3019)
     * Interaktiv kursmiljö?
     * Lite uppgift --> Mycket interaktivitet
     * Uppdelning av hemuppgifter kan vara bra att köra genom peer-review
     * Envägs anonymitet/peer review
     * Rekommenderade uppgifter som aggregeras till data som visar vad som lärts in
+        * Mindre uppgifter som är mer av deluppgifter men som underbygger det som ska testas på labarna
         * Visa snabbare vad som lärts in
-        * Obligatoriskt, del av kursen rekommenderat -> olika nivåer av deltagande
+        * Om det är obligatoriskt istället för rekommenderat som del av kursen får man olika nivåer av deltagande
         * I labbarna kanske det är mer öppet, medan de rekommenderade uppgifterna är styrande
     * Spelifiering
         * Det är sällan en fattar helt fel, går det att anonymisera frågor bara?
         * Examinationen nu görs på 'fel sätt', i vanliga fall testas en viss kunskap efter en viss gräns, här testas bara en del fast överlag
         * Svårare uppgifter kan ge underlag till högre betyg, små uppgifter får igång en
         * Påbyggande labar där det blir svårare och svårare -> högre betyg i labkursen
-        * Det finns många fall där det uppmuntrar till "fusk"
+        * Det finns många fall där stora belöningar uppmuntrar till "fusk", bonuuspoäng och betyg ex.
     * Risk för "mönstermatchning", 30% är en ren gissning, det händer nog överallt
+        * Mönstermatchning = titta på kod och försök kopiera in efter ett mönster
+    * När har en förstått uppgiften?
+        * Något som liknar socractic?
+        * 
 * Metaspelifiering
     * Deklarativa språk är den enda han gjort själv
     * Det roligaste är nog i början när man tittar på hela ämnet, val av kurslitteratur
