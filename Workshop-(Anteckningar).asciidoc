@@ -24,6 +24,3 @@ Nu har du ett väl fungerande system och det skalar bra med de nya kurserna som 
 (The big reveal)
 
 Vi är en grupp studenter som vill bygga en webapp för att främja inlärning ... Här är några mockups som vår konceptgrupp tagit fram och vi skulle gärna vilja höra er feedback på. I övrigt vill vi tacka er för ert deltagande, ta mer av fikat som finns kvar (om det finns kvar) och så träffs vi kanske till presentationen.
-
-## Scenario ?
-Du har haft ditt system i två år nu och du märker att det fungerar bra. Tyvärr tar det ganska mycket tid, faktum är att chefen precis dumpat en till kurs på dig och nu har du för lite tid. Går det att optimera så att underhållet av kursmomentet inte tar för mycket tid? (Kom ihåg att det får ta lite tid att sätta upp första gången.)
