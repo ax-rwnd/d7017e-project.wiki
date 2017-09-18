@@ -57,7 +57,8 @@ Workshop Gruppen har börjat identifiera vilka personer som ska delta och viktig
 
 User interface gruppen ( tidigare jämförelse) kommer att sammanställa ett dokument över punkter med likheter mellan intervju och teori. De kommer att göra några mockups över hur frontend kan komma att se ut. Detta för att väcka tankar över hur det kan se ut och skapa en design diskussion i gruppen. 
 
-Plattform har kollat på tech.io och snackat med Jatko, ser ut som att bästa alternativet är att överge tech.io och köra på Jatkos backend. Resten av gruppen tycker det låter ok och beslut om att använda Jatkos lösning togs. Plattform gruppen ska fortsätta undersöka hur Jatkos backend fungerar, testa den lite osv. 
+Plattform har kollat på tech.io och snackat med Jatko, ser ut som att bästa alternativet är att överge tech.io och köra på Jatkos backend Sockr. Resten av gruppen tycker det låter ok och beslut om att använda Sockr. Plattform gruppen ska fortsätta undersöka hur Jatkos backend fungerar, testa den lite osv. 
 
-Presentation som en från varje grupp ska framföras på torsdag, en presentation på google ska skapas och delas så att de från varje grupp som ska presentera kan skriva in de punkter de vill ta upp. Ska vara en liten kortare sammanfattning.
+Presentation som en från varje grupp ska framföras på torsdag, en presentation på google ska skapas och delas så att de från varje grupp som ska presentera kan skriva in de punkter de vill ta upp. Ska vara en liten kortare sammanfattning. 
+
 
