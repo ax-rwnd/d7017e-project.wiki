@@ -1,8 +1,12 @@
+## Scenario 1
 Du har precis börjat en kurs i ett ämne du inte är jätteintresserad av. Läraren har gett dig en helt bunt med rekommenderade uppgifter, men de ser inte särskilt intressanta ut. Vilken typ av system av moment skulle motivera dig?
 (Bredda på?)
 
+## Scenario 2
 Kursansvarig springer in på ditt kontor en sen fredagseftermiddag och säger att du har för få kursmoment, samt att kursen börjar på måndag. Du inser att det är för sent att fixa det, men till nästa kursgång, fundera över ett system som skulle kunna motivera dina studenter att göra rekommenderade uppgifter.
 
+## Scenario 3
 Du har haft ditt system i två år nu och du märker att det fungerar bra. Tyvärr tar det ganska mycket tid, faktum är att kursansvarig precis dumpat en till kurs på dig och nu har du för lite tid. Går det att optimera så att underhållet av kursmomentet inte tar för mycket tid? (Kom ihåg att det får ta lite tid att sätta upp första gången.)
 
+## Scenario 4
 Nu har du ett väl fungerande system och det skalar bra med de nya kurserna som du måste hålla, men eleverna efterfrågar ett e-verktyg, året är ju trots allt 2017. Hur ser detta verktyg ut? Tänk webdesign utan detaljer!
