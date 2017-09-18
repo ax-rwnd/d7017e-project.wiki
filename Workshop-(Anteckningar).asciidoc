@@ -2,5 +2,8 @@
     * Vilken typ av system skulle kunna vara roligt?
 
 Du har precis börjat en kurs i ett ämne du inte är jätteintresserad av. Läraren har gett dig en helt bunt med rekommenderade uppgifter, men de ser inte särskilt intressanta ut. Vilken typ av system av moment skulle motivera dig?
+(Bredda på?)
 
 Kursansvarig springer in på ditt kontor en sen fredagseftermiddag och säger att du har för få kursmoment, samt att kursen börjar på måndag. Du inser att det är för sent att fixa det, men till nästa kursgång, fundera över ett system som skulle kunna motivera dina studenter att göra rekommenderade uppgifter.
+
+Du har haft ditt system i två år nu och du märker att det fungerar bra. Tyvärr tar det ganska mycket tid, faktum är att kursansvarig precis dumpat en till kurs på dig och nu har du för lite tid. Går det att optimera och/eller automatisera uppgiften för att hinna hålla momentet?
