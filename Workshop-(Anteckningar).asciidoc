@@ -3,8 +3,10 @@
 * Anteckningspapper (A4)
 * Pennor, wb eller tusch
 * Post-its
-* _Go' Fika!_
+* *Go' Fika!*
 
+## Introduktion
+Vi läser det femte året på informations- och kommunikationsteknik och gör just nu vårt projekt. Som en del av våra förundersökningar håller vi nu denna workshop där vi kommer utforska pedagogiska möjligheter genom ett antal scenarion. Sätt er vid ett bord; Ni kommer få göra uppgifter, varefter ni ska presentera era resultat för oss andra och så kan vi diskutera resultaten tillsammans.
 
 ## Scenario 1
 Du har precis börjat en kurs i ett ämne du inte är jätteintresserad av, <sarcasm>exempelvis 7,5hp skattedeklaration</sarcasm>. Läraren har gett dig en helt bunt med rekommenderade uppgifter, men de ser inte särskilt intressanta ut. Vilken typ av system av moment skulle motivera dig?
