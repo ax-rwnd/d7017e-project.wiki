@@ -5,22 +5,22 @@
 * Post-its
 * *Go' Fika!*
 
-## Introduktion
+## Introduktion 10min
 Vi läser det femte året på informations- och kommunikationsteknik och gör just nu vårt projekt. Som en del av våra förundersökningar håller vi nu denna workshop där vi kommer utforska pedagogiska möjligheter genom ett antal scenarion. Sätt er vid ett bord; Ni kommer få göra uppgifter, varefter ni ska presentera era resultat för oss andra och så kan vi diskutera resultaten tillsammans.
 
-## Scenario 1
+## Scenario 1 10min tanke + 10 min presentation
 Du har precis börjat en kurs i ett ämne du inte är jätteintresserad av, <sarcasm>exempelvis 7,5hp skattedeklaration</sarcasm>. Läraren har gett dig en helt bunt med rekommenderade uppgifter, men de ser inte särskilt intressanta ut. Vilken typ av system av moment skulle motivera dig?
 (Behöver vi mindre deluppgifter redan här?)
 
-## Scenario 2
+## Scenario 2 10min tanke + 10 min presentation
 Efter många år finner du nu dig själv i sitsen som examinator för den där tråkiga kursen. Chefen springer in på ditt kontor en sen fredagseftermiddag och säger att du har för få kursmoment och att kursplanen spikas på måndag. Du sätter dig ned, som den motiverade examinatorn du är och funderar över ett system som skulle kunna motivera dina studenter, varpå du kommer att tänka på ditt gamla koncept.
 
 Du vill få detta att fungera på lång sikt, vilka begränsningar måste du göra som lärare? Hur skulle du applicera ditt system i praktiken? Kom ihåg att detta inte är den enda kursen du måste hålla, utan att det finns åtminstone en till.
 
-## Scenario 3
+## Scenario 3 10min tanke + 10 min presentation
 Nu har du ett väl fungerande system och det skalar bra med de nya kurserna som du måste hålla, men eleverna efterfrågar ett e-verktyg, året är ju trots allt 2017. Hur ser detta verktyg ut? Tänk webdesign utan detaljer, försök att fånga användarupplevelsen!
 
-## Avslut
+## Avslut 20 min
 (The big reveal)
 
 Vi är en grupp studenter som vill bygga en webapp för att främja inlärning ... Här är några mockups som vår konceptgrupp tagit fram och vi skulle gärna vilja höra er feedback på. I övrigt vill vi tacka er för ert deltagande, ta mer av fikat som finns kvar (om det finns kvar) och så träffs vi kanske till presentationen.
