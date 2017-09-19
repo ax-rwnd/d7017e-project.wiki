@@ -20,6 +20,8 @@ Gå tillbaka för att bygga och köra:
 
 `docker run -p 8000:80 -v $(pwd):/app sockr`
 
+Sockr kommer man sen åt på `localhost:8000`
+
 Stäng med `Ctrl+C`
 
 Det går att köra som daemon med `-d` för att stänga då finns i Dockers dokumentation.
