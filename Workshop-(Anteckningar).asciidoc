@@ -11,7 +11,7 @@ Vi läser det femte året på informations- och kommunikationsteknik och gör ju
 ## Scenario 1 10min tanke + 10 min presentation
 Du har precis börjat en kurs i ett ämne du inte är jätteintresserad av, <sarcasm>exempelvis 7,5hp skattedeklaration</sarcasm>. Läraren har gett dig en helt bunt med rekommenderade uppgifter, men de ser inte särskilt intressanta ut. Vilken typ av system eller moment skulle motivera dig?
 
-* Vilket ämne?
+* Vilket ämne kan du tänka dig har detta problem?
 * Måste uppgiften redovisas? Om så, hur?
 * Vilket material behövs?
 
