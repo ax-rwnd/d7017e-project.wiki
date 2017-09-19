@@ -9,8 +9,10 @@
 Vi läser det femte året på informations- och kommunikationsteknik och gör just nu vårt projekt. Som en del av våra förundersökningar håller vi nu denna workshop där vi kommer utforska pedagogiska möjligheter genom ett antal scenarion. Sätt er vid ett bord; Ni kommer få göra uppgifter, varefter ni ska presentera era resultat för oss andra och så kan vi diskutera resultaten tillsammans.
 
 ## Scenario 1 10min tanke + 10 min presentation
-Du har precis börjat en kurs i ett ämne du inte är jätteintresserad av, <sarcasm>exempelvis 7,5hp skattedeklaration</sarcasm>. Läraren har gett dig en helt bunt med rekommenderade uppgifter, men de ser inte särskilt intressanta ut. Vilken typ av system av moment skulle motivera dig?
-(Behöver vi mindre deluppgifter redan här?)
+Du har precis börjat en kurs i ett ämne du inte är jätteintresserad av, <sarcasm>exempelvis 7,5hp skattedeklaration</sarcasm>. Läraren har gett dig en helt bunt med rekommenderade uppgifter, men de ser inte särskilt intressanta ut. Vilken typ av system eller moment skulle motivera dig?
+* Vilket ämne?
+* Måste uppgiften redovisas? Om så, hur?
+* Vilket material behövs?
 
 ## Scenario 2 10min tanke + 10 min presentation
 Efter många år finner du nu dig själv i sitsen som examinator för den där tråkiga kursen. Chefen springer in på ditt kontor en sen fredagseftermiddag och säger att du har för få kursmoment och att kursplanen spikas på måndag. Du sätter dig ned, som den motiverade examinatorn du är och funderar över ett system som skulle kunna motivera dina studenter, varpå du kommer att tänka på ditt gamla koncept.
