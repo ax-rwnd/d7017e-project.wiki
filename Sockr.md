@@ -25,3 +25,7 @@ Sockr kommer man sen åt på `localhost:8000`
 Stäng med `Ctrl+C`
 
 Det går att köra som daemon med `-d` för att stänga då finns i Dockers dokumentation.
+
+## TODO
+
+Vi måste byta från SQLite3 till t.ex MySQL.
