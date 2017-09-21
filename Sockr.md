@@ -10,7 +10,7 @@ Ladda ner en fil som fattas:
 
 OBS! En rad nedan!
 
-`wget https://raw.githubusercontent.com/ArmedGuy/Sockr/2e6983b3fd75b90fbcaab209c6685bb56fc8ab5f/Sockr/settings.py`
+`wget https://raw.githubusercontent.com/ArmedGuy/Sockr/2ab46f982b0afb7fbfdc157cf642c0d94879e2d4/Sockr/settings.py`
 
 Gå tillbaka för att bygga och köra:
 
@@ -18,7 +18,7 @@ Gå tillbaka för att bygga och köra:
 
 `docker build -t sockr .`
 
-`docker run -p 8000:80 -v $(pwd):/app --name sockr sockr`
+`docker run -p 8000:80 -v $(pwd):/app --name sockr --rm sockr`
 
 Sockr kommer man sen åt på `localhost:8000`
 
