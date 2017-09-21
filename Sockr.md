@@ -18,7 +18,7 @@ Gå tillbaka för att bygga och köra:
 
 `docker build -t sockr .`
 
-`docker run -p 8000:80 -v $(pwd):/app -t sockr sockr`
+`docker run -p 8000:80 -v $(pwd):/app --name sockr sockr`
 
 Sockr kommer man sen åt på `localhost:8000`
 
