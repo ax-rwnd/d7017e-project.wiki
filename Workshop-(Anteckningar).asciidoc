@@ -5,23 +5,35 @@
 * Post-its
 * *Go' Fika!*
 
-## Introduktion 10min
+## Introduktion 10 min
 Vi läser det femte året på informations- och kommunikationsteknik och gör just nu vårt projekt. Som en del av våra förundersökningar håller vi nu denna workshop där vi kommer utforska pedagogiska möjligheter genom ett antal scenarion. Sätt er vid ett bord; Ni kommer få göra uppgifter, varefter ni ska presentera era resultat för oss andra och så kan vi diskutera resultaten tillsammans.
 
-## Scenario 1 10min tanke + 10 min presentation
-Du har precis börjat en kurs i ett ämne du inte är jätteintresserad av, <sarcasm>exempelvis 7,5hp skattedeklaration</sarcasm>. Läraren har gett dig en helt bunt med rekommenderade uppgifter, men de ser inte särskilt intressanta ut. Vilken typ av system eller moment skulle motivera dig?
+## Scenario 1 10 min inom grupp + 10 min diskussion
+Du har precis börjat en kurs där du ska lära dig programmera i ett programmeringsspråk som du inte är särskilt intresserad av. Läraren har gett dig en helt bunt med rekommenderade uppgifter, men de ser inte särskilt intressanta ut. Vilken typ av system eller moment skulle motivera dig att göra övningarna? Dröm fritt! Inget är för långsökt.
 
 * Vilket ämne kan du tänka dig har detta problem?
 * Måste uppgiften redovisas? Om så, hur?
 * Vilket material behövs?
+* Vad skulle finnas med på en lista av highlights?
 
-## Scenario 2 10min tanke + 10 min presentation
+## Scenario 2 10 min inom grupp + 10 min diskussion
 Efter många år finner du nu dig själv i sitsen som examinator för den där tråkiga kursen. Chefen springer in på ditt kontor en sen fredagseftermiddag och säger att du har för få kursmoment och att kursplanen spikas på måndag. Du sätter dig ned, som den motiverade examinatorn du är och funderar över ett system som skulle kunna motivera dina studenter, varpå du kommer att tänka på ditt gamla koncept.
 
 Du vill få detta att fungera på lång sikt, vilka begränsningar måste du göra som lärare? Hur skulle du applicera ditt system i praktiken? Kom ihåg att detta inte är den enda kursen du måste hålla, utan att det finns åtminstone en till.
 
-## Scenario 3 10min tanke + 10 min presentation
+* Vad är mest tidskrävande?
+* Går det att sortera era highlights efter tidsåtgång?
+* Hur lång tid får momentet ta att utveckla och underhålla?
+* Vad är för tidskrävande?
+
+## Scenario 3 15 min inom grupp + 10 min diskussion
 Nu har du ett väl fungerande system och det skalar bra med de nya kurserna som du måste hålla, men eleverna efterfrågar ett e-verktyg, året är ju trots allt 2017. Hur ser detta verktyg ut? Tänk webdesign utan detaljer, försök att fånga användarupplevelsen!
+
+*Fokusera på användarupplevelsen kring själva momentet.*
+
+* Hur ger man input?
+* Hur ser era highlights ut i praktiken?
+* Ser ni några andra begränsningar?
 
 ## Avslut 20 min
 (The big reveal)
