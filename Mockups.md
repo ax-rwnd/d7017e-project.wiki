@@ -3,3 +3,9 @@
 ![App](https://cdn.pbrd.co/images/GM7LJ6k.png)
 
 ![alt classroom](https://cdn.pbrd.co/images/GM7M40l.png)
+
+![scoreboard](https://pasteboard.co/GM7N2xQ.png)
+
+![scoreboard-disabled](https://pasteboard.co/GM7NifC.png)
+
+![notification](https://pasteboard.co/GM7NwmJ.png)
