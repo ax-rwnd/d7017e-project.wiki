@@ -4,8 +4,8 @@
 
 ![alt classroom](https://cdn.pbrd.co/images/GM7M40l.png)
 
-![scoreboard](https://pasteboard.co/GM7N2xQ.png)
+![scoreboard](https://image.ibb.co/jvex3k/mockup_highscores.png)
 
-![scoreboard-disabled](https://pasteboard.co/GM7NifC.png)
+![scoreboard-disabled](https://image.ibb.co/jCFy9Q/mockup_highscores_disabled.png)
 
-![notification](https://pasteboard.co/GM7NwmJ.png)
+![notification](https://image.ibb.co/dcBGw5/mockup_notification.png)
