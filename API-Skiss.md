@@ -9,16 +9,15 @@ POST:
 
 ### /api/user/login  
 Requirements: CassToken  
-GET: 
-
-/api/users/{userid}/courses/{courseid}/assignments/{assignmentid} --> GETS SPECIFIC ASSIGNMENT THAT THE USED HAS SUBMITTED
-/api/users/{userid}/courses/{courseid}/assignments/ --> POST Assignment submisson. Returns assignmentID
-
+GET:   
+/api/users/{userid}/courses/{courseid}/assignments/{assignmentid} --> GETS SPECIFIC ASSIGNMENT THAT THE USED HAS SUBMITTED 
+ 
+/api/users/{userid}/courses/{courseid}/assignments/ --> POST Assignment submisson. Returns assignmentID 
+ 
 /api/courses/{courseid}/assignments/{assignmentid}--> GETS ACTUAL ASSIGNMENT
 
-### /api/user/course/assignments/assignmentCode
-Requirements: APItoken
-GET: /api/user/course/assignments/{}
+### /api/user/course/assignments/assignmentCode  
+Requirements: APItoken  GET: /api/user/course/assignments/{}  
 POST: assignmentCode
 
 ### /api/
