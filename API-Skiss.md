@@ -1,6 +1,6 @@
 ### /api/user
-Requirements: APItoken
-GET: /api/user/{USERID}
+Requirements: APItoken  
+GET: /api/user/{USERID}  
 DELETE: /api/user/{USERID}
 
 ### /api/user/register
