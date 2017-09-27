@@ -4,11 +4,11 @@ GET: /api/user/{USERID}
 DELETE: /api/user/{USERID}
 
 ### /api/user/register
-Requirements: CassToken
+Requirements: CassToken  
 POST: 
 
-### /api/user/login
-Requirements: CassToken
+### /api/user/login  
+Requirements: CassToken  
 GET: 
 
 /api/users/{userid}/courses/{courseid}/assignments/{assignmentid} --> GETS SPECIFIC ASSIGNMENT THAT THE USED HAS SUBMITTED
