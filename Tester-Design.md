@@ -9,7 +9,7 @@ Request to test code (JSON), version 0
     'code':'print("hello world")',
     'tests': [
         {'stdin':'', 'stdout':'hello world\n', 'id': 0},
-        {'stdin':'hi', args: [] 'stdout':'hello world\n', 'id': 1}
+        {'stdin':'hi', 'args': [], 'stdout':'hello world\n', 'id': 1}
     ],
     'optional_tests': [...]
 }
