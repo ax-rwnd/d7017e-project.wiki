@@ -1,0 +1,28 @@
+# Grupp 2:
+
+## Scenario 1:
+Börjar med att skriva ner egna funderingar på postit lappar.
+
+Socialt stöd, cheering! peer-pressure. mycket feedback, visuellt synligt resultat, se progress, redovisning, syfte med uppgifterna, del av någonting större, digital miljö, tävling (Niklas), svårt att göra en uppgift som passar alla, (josef) inte mycket tävlingsmänniska, vill vinna, men dålig förlorare, lagtävling  
+
+Allt måste inte redovisas med dom som inte är alltför motiverade kan det vara en kick? 
+
+Lärar platform, börja svara på 10 frågor för att ta reda på vilken typ av person du är? Anpassa sidan efter svaren på frågorna. Design av en uppgift så att den kan vinklas till olika användare. 
+
+Interaktivt lärarmaterial, inget syfte, demotiverande för kvinnor enl. forskning
+ 
+## Scenario 2:
+<startar långsamt>
+(josef) höll en kurs i medieteknik med genomsnitt 2.5, studenter fick skriva blogg, feedback från föreläsningar, göra kursen svårare. Gruppuppgifter, opponera på andra grupper, alla måste förstå uppgiften. youtube! 
+
+Studenter gör egna uppgifter till ett moment, lös av en annan grupp av studenter, bästa uppgifterna kan återanvändas av föreläsaren nästa år. peer-rättning 
+
+Självrättande uppgifter
+
+
+
+
+
+
+
+
