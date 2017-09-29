@@ -58,6 +58,9 @@
 * Olika UI skins, personifiering av programmet.
     * Personlighetstest, risk för konstiga antaganden
 
+## Kravspecgrejen
+* Webkursen ska implementera en del av det vi gör/inte gör
+
 # Grupp 2:
 
 ## Scenario 1:
