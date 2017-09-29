@@ -8,13 +8,6 @@
     * Svårt att examinera, alla mål måste mötas.
     * Uppgifter med liknande innehåll.
 * Constructive alignment, hur mål, uppgifter och examination hänger ihop.
-'''
-    Uppgifter
-     /     \
-    /        \
-Mål --------- Examination
-'''
-
 * Snabb feedback
 * Formativ bedömning är bättre än summativ bedömning, formativ bedömning = kontinuerlig bedömning
 * Gruppbelöningar, maskera bort det personliga resultatet
@@ -60,7 +53,10 @@ Mål --------- Examination
     * Wiki
     * Stackoverflow
     * Finns det lösningar tillgängliga för deta? Mediawiki, discourse?
-
+* Mentometer kan vara intressant, ex. kahoot
+* Rättning av kod!
+* Olika UI skins, personifiering av programmet.
+    * Personlighetstest, risk för konstiga antaganden
 
 # Grupp 2:
 
