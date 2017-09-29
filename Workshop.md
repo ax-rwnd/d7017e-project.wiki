@@ -19,6 +19,15 @@ Mål --------- Examination
 * Formativ bedömning är bättre än summativ bedömning, formativ bedömning = kontinuerlig bedömning
 * Gruppbelöningar, maskera bort det personliga resultatet
 * Grupptävlingar
+* Synliggör målet, tillhandahåll flera kontexter till samma uppgift.
+    * Goda genusegenskaper
+* AI Avatar som ger feedback
+* Frihet + svåra uppgifter är det som folk minns och tar med sig.
+* Större uppgifter, kombinera grupp- och solouppgifter som gärna får hänga ihop
+
+## Scenario 2
+* Ändringar till kurser sker gradvis, en lab i kursen görs om först, inte allt samtidigt
+* 
 
 # Grupp 2:
 
