@@ -8,10 +8,17 @@
     * Svårt att examinera, alla mål måste mötas.
     * Uppgifter med liknande innehåll.
 * Constructive alignment, hur mål, uppgifter och examination hänger ihop.
+'''
     Uppgifter
      /     \
     /        \
 Mål --------- Examination
+'''
+
+* Snabb feedback
+* Formativ bedömning är bättre än summativ bedömning, formativ bedömning = kontinuerlig bedömning
+* Gruppbelöningar, maskera bort det personliga resultatet
+* Grupptävlingar
 
 # Grupp 2:
 
