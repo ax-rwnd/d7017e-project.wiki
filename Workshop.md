@@ -27,7 +27,22 @@ Mål --------- Examination
 
 ## Scenario 2
 * Ändringar till kurser sker gradvis, en lab i kursen görs om först, inte allt samtidigt
-* 
+    * Som ett fulhack skulle gamla uppgifter kunna delas
+    * Kortare feedback-loop
+    * Gamla uppgifter med en ny kontext
+* Uppdatera kursintroduktionen är billigt och gör målen mer tydliga
+* När ska kunskaper mätas
+    * Genomgående, vägda betyg, min/max, median eller average?
+    * I slutet, "gammaldags" tenta
+* Dåliga på att ge feedback på ansats 
+    * Erfarna lärare kan oftast bättre
+    * Överlämningen måste kanske arbetas på
+* Peer-to-peer feedback är schysst
+    * Går (förmodligen) att implementera i vår lösning
+* Inverkan från tidigare elever
+    * Behålla vissa delar från ev. studentforum
+* Experimentera med hur kursen ser ut
+    * Låt det vara dåligt en gång för att testa grejer
 
 # Grupp 2:
 
