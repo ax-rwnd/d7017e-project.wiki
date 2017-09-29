@@ -1,3 +1,18 @@
+# Grupp 1
+
+## Scenario 1
+* Låt uppgifter hänga ihop.
+* Andra belöningar, inte bara för uppgiften, achievements och troféer.
+* Tillräcklickt bra -> fika?
+* Välja vilka uppgifter som ska göras.
+    * Svårt att examinera, alla mål måste mötas.
+    * Uppgifter med liknande innehåll.
+* Constructive alignment, hur mål, uppgifter och examination hänger ihop.
+    Uppgifter
+     /     \
+    /        \
+Mål --------- Examination
+
 # Grupp 2:
 
 ## Scenario 1:
