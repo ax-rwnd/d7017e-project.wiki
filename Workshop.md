@@ -43,6 +43,24 @@ Mål --------- Examination
     * Behålla vissa delar från ev. studentforum
 * Experimentera med hur kursen ser ut
     * Låt det vara dåligt en gång för att testa grejer
+* Muntlig feedback
+    * Svårt att skala upp
+
+## Scenraio 3
+* Anonyma frågor. Live.
+    * Alla verkar vilja ha detta. Fixa.
+    * "Förstod ni vad jag sa?"
+    * Direkt feedback
+* Mer direkt kontakt lärare -> studenter
+    * Direktchatt
+* Autogenererad feedback till läraren
+    * Aggregera data från röstningen till relevanta mätpunkter
+    * Ger kortare feedback-loop till läraren
+* Studentgenerera kunskapsbank
+    * Wiki
+    * Stackoverflow
+    * Finns det lösningar tillgängliga för deta? Mediawiki, discourse?
+
 
 # Grupp 2:
 
