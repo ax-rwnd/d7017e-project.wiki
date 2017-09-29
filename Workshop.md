@@ -60,6 +60,7 @@
 
 ## Kravspecgrejen
 * Webkursen ska implementera en del av det vi gör/inte gör
+* Smorgoesboard av uppgifter
 
 # Grupp 2:
 
