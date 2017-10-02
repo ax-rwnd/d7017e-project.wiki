@@ -87,7 +87,7 @@ Workshop mockup grupp 1
 ![Workshop mockup grupp 1](http://i67.tinypic.com/10zmhpw.jpg)
 
 Workshop mockup grupp 2
-![Workshop mockup grupp 2](http://sv.tinypic.com/r/v6m8tx/9)
+![Workshop mockup grupp 2](http://i68.tinypic.com/v6m8tx.jpg)
 
 
 
