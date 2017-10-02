@@ -84,6 +84,8 @@ Studenter gör egna uppgifter till ett moment, lös av en annan grupp av student
 Självrättande uppgifter
 
 
+![Workshop mockup grupp 1](https://photos-5.dropbox.com/t/2/AABWptxVg5FRrY3bMmYqe0fcwnT8U4mIYBxDgo_LNOo3fQ/12/705777773/jpeg/32x32/1/_/1/2/Workshopmockup-2.jpg/EL-nnOkFGAQgBygH/4zz-KMIZ0wLWzt7KIw3BgNuhB8aPcZ0cKGVUn0_iesY?size=1600x1200&size_mode=3)
+
 
 
 
