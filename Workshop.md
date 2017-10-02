@@ -83,8 +83,11 @@ Studenter gör egna uppgifter till ett moment, lös av en annan grupp av student
 
 Självrättande uppgifter
 
-
+Workshop mockup grupp 1
 ![Workshop mockup grupp 1](http://i67.tinypic.com/10zmhpw.jpg)
+
+Workshop mockup grupp 2
+![Workshop mockup grupp 2](http://sv.tinypic.com/r/v6m8tx/9)
 
 
 
