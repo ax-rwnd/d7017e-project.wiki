@@ -12,5 +12,5 @@
     Post a submission to database and return its id
 ### GET: /submision/<course>
     Get all submission related to "course" from database
-### GET: /submission/<course>/<id>
+### GET: /submission/\<course>/<id>
     Get submission from "course" with id "id"
