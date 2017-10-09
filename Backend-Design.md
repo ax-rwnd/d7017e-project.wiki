@@ -10,7 +10,9 @@
     Get all submissions from database
 ### POST: /submission
     Post a submission to database and return its id
-### GET: /submision/<course>
+### GET: /submision/\<course>
     Get all submission related to "course" from database
-### GET: /submission/\<course>/<id>
+### GET: /submission/\<course>/\<id>
     Get submission from "course" with id "id"
+### POST: /test
+    Post code to test server and return result
