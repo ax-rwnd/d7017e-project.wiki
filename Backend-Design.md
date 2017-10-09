@@ -5,5 +5,6 @@
     * Gamification platform
 * Backend communicates with tester and frontend
 
-## asd
-### asd
+## API endpoints
+### GET: /submission
+    Get all submissions from database
