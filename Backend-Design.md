@@ -8,3 +8,9 @@
 ## API endpoints
 ### GET: /submission
     Get all submissions from database
+### POST: /submission
+    Post a submission to database and return its id
+### GET: /submision/<course>
+    Get all submission related to "course" from database
+### GET: /submission/<course>/<id>
+    Get submission from "course" with id "id"
