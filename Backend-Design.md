@@ -6,7 +6,7 @@
 * Backend communicates with tester and frontend
 
 # API endpoints
-HTTP requests sent to this endpoint will return a JSON-encoded HTTP response.
+HTTP requests sent to these endpoints will return a JSON-encoded HTTP response.
 <!--
 ## /submissions
 A submission is user submitted code, which is related to a user and an assignment.
