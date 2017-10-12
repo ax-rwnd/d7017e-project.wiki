@@ -75,7 +75,6 @@ Example:
 }
 ```
 Response:
-Gives a response
 ```
 {
     'results': [
