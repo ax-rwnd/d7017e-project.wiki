@@ -17,13 +17,16 @@ A submission is user submitted code, which is related to a user and an assignmen
 -->
 
 ## /courses
+### GET: /courses/{course_id}/users
+    Auth: CAS
+    Usage: Get all users taking the specified course
+### GET: /courses/{course_id}/submissions
+    Auth: CAS
+    Usage: Get all submissions related to a course
 ### POST: /courses/{course_id}/submissions
     Auth: CAS
     Usage: Post a submission to database and return its id
     TODO: Define POST parameters required
-### GET: /courses/{course_id}/submissions
-    Auth: CAS
-    Usage: Get all submissions related to a course
 ### GET: /courses/{course_id}/submissions/{submission_id}
     Auth: CAS
     Usage: Get a specific submission from a course
@@ -35,6 +38,10 @@ A submission is user submitted code, which is related to a user and an assignmen
     Usage: Gets a specific test
 ## /users
 A user of the system
+### GET: /users?ids={ids}
+    Auth: CAS
+    Usage: Get all specified users in ids.
+    Query Params: ids: A comma-separated list of the User IDs.
 ### GET: /users/{user_id}
     Auth: CAS
     Usage: Get a specific user
