@@ -6,18 +6,26 @@
 * Backend communicates with tester and frontend
 
 # API endpoints
+<!--
 ## /submissions
 A submission is user submitted code, which is related to a user and an assignment.
 ### GET: /submissions
     Auth: CAS
-    Usage: Get all submissions from database
+    Usage: Get all submissions from database.
+    TODO: Do we really need this?
+-->
+
+## /courses
 ### POST: /courses/{course_id}/submissions
     Auth: CAS
     Usage: Post a submission to database and return its id
+    TODO: Define POST parameters required
 ### GET: /courses/{course_id}/submissions
     Auth: CAS
     Usage: Get all submissions related to a course
 ### GET: /courses/{course_id}/submissions/{submission_id}
+    Auth: CAS
+    Usage: Get a specific submission from a course
 ## /users
 A user of the system
 ### GET: /users/{user_id}
@@ -30,8 +38,23 @@ A user of the system
     Auth: CAS
     Usage: Create a user
     TODO: Define POST parameters required
-### GET: /users/{user_id}
+### GET: /users/{user_id}/submissions
+    Auth: CAS
+    Usage: Get all submissions of a specified user
+    TODO: Do we really need this?
+### GET: /users/{user_id}/courses
+    Auth: CAS
+    Usage: Get all courses that the user is taking
+### POST: /users/{user_id}/courses
+    Auth: CAS
+    Usage: Register a user for a new course
+    TODO: Define POST parameters required
+### GET: /users/{user_id}/courses/{course_id}/submissions
+    Auth: CAS
+    Usage: Get all submissions of a specified user from a specified course
 ## /test
-User code posted to this endpoint will be sent to the test server for testing.
+User code posted to this endpoint will be sent to the Tester server for testing.
 ### POST: /test
-    Post code to test server and return result
+    Auth: CAS
+    Usage: Post code to test server and return result
+    TODO: Define POST parameters required
