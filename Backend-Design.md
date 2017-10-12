@@ -11,7 +11,7 @@ A submission is user submitted code, which is related to a user and an assignmen
 ### GET: /submissions
     Auth: CAS
     Usage: Get all submissions from database
-### POST: /submissions
+### POST: /courses/{course_id}/submissions
     Auth: CAS
     Usage: Post a submission to database and return its id
 ### GET: /courses/{course_id}/submissions
