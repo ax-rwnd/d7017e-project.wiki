@@ -27,6 +27,12 @@ A submission is user submitted code, which is related to a user and an assignmen
 ### GET: /courses/{course_id}/submissions/{submission_id}
     Auth: CAS
     Usage: Get a specific submission from a course
+### GET: /courses/{course_id}/tests/
+    Auth: CAS
+    Usage: Gets all tests related to a course
+### GET: /courses/{course_id}/tests/{test_id}
+    Auth: CAS
+    Usage: Gets a specific test
 ## /users
 A user of the system
 ### GET: /users/{user_id}
@@ -59,5 +65,12 @@ User code posted to this endpoint will be sent to the Tester server for testing.
     Auth: CAS
     Usage: Post code to test server and return result
     Content-Type: application/json
-    Data Params: 
-    TODO: Define POST parameters required. 
+    Data Params: lang [string], code [string], test_id [string]
+Example:
+```
+{
+    'lang':'python3',
+    'code':'print("hello world")',
+    'test_id':'2hausd7217308dh8xz98'
+}
+```
