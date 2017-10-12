@@ -66,7 +66,7 @@ User code posted to this endpoint will be sent to the Tester server for testing.
     Usage: Post code to test server and return result
     Content-Type: application/json
     Data Params: lang [string], code [string], test_id [string]
-Example:
+Example request:
 ```
 {
     'lang':'python3',
@@ -74,7 +74,7 @@ Example:
     'test_id':'2hausd7217308dh8xz98'
 }
 ```
-Response:
+Example response:
 ```
 {
     'results': [
