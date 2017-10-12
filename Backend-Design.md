@@ -74,3 +74,13 @@ Example:
     'test_id':'2hausd7217308dh8xz98'
 }
 ```
+Response:
+Gives a response
+```
+{
+    'results': [
+        {'id':0, 'time': 45, 'ok': true},
+        ...
+    ]
+}
+```
