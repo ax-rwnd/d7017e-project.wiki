@@ -1,18 +1,18 @@
 # Staging Machines
 Common IP: 130.240.5.119
-    Tester SSH:     :2222
-    Tester-server   :9100
-    Backend SSH:    :2223
-    Backend-server  :8000
-    Frontend SSh:   :2224
-    Frontend-server :4200
-    Jenkins SSH     :2225
+    * Tester SSH:     :2222
+    * Tester-server   :9100
+    * Backend SSH:    :2223
+    * Backend-server  :8000
+    * Frontend SSh:   :2224
+    * Frontend-server :4200
+    * Jenkins SSH     :2225
 
 # MongoDB
-    Common IP: 130.240.5.132
-    SSH:    :22
-    MongoDB :27017
+    * Common IP: 130.240.5.132
+    * SSH:    :22
+    * MongoDB :27017
     
 # Load Balancer
-    Common IP: 130.240.5.118
-    Tester Proxy: 9100
+    * Common IP: 130.240.5.118
+    * Tester Proxy: 9100
