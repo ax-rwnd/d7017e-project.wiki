@@ -16,3 +16,10 @@
 # Load Balancer
 * Common IP: 130.240.5.118
     * Tester Proxy: 9100
+
+# Forwarded Ports
+* Staging
+    * :8000
+    * :8080
+* Load balancer
+    * :80
