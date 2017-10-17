@@ -22,3 +22,30 @@ Gives a response
         ...
     ]
 }
+
+Nightly version 0.1
+```
+{
+    'lang':'python3',
+    'code':'print("hello world")',
+    'tests': { 'io':[
+                        {'stdin':'', 'stdout':'hello world\n', 'id': 0},
+                        {'stdin':'hi', 'args': [], 'stdout':'hello world\n', 'id': 1}
+                    ],
+               'lint':true
+             }
+    ],
+    'optional_tests': {'io':[...],
+                        ...
+                      }
+}
+```
+Gives a response
+```
+{
+    'results': {
+        'io': [{'id':0, 'time': 45, 'ok': true}, ... ],
+        'lint': 'Syntax error: ...',
+        ...
+    }
+}
