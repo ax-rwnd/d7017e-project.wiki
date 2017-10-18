@@ -37,7 +37,11 @@ Get response:
         name: 'Course name',
         code: 'Course code',
         course_info: 'Course info',
-        rewards: [{progress: 10}, {score: 20}, ...]
+        rewards: {
+                    progress: 10, 
+                    score: 20, 
+                    ...
+                 }
       },
       ...
      ]
