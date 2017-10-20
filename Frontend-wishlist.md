@@ -4,7 +4,6 @@
 Post body:
 
      {
-        course_id: '0000000',
         name: 'Course name',
         code: 'Course code',
         course_info: 'Course info',
@@ -53,7 +52,6 @@ Not sure how much information should be returned by this call. The request to ge
 Post body:
 
      {
-        assignment_id: '1111111',
         course_id: '0000000',
         name: 'Assignment name',
         text: 'Assignment text'
@@ -67,7 +65,6 @@ If we only have one test per assignment this might as well be included in 'post 
 Post body:
 
      {
-        test_id: '2222222',
         assignment_id: '1111111',
         lang: 'Programming language'
         test: 'Test code',
