@@ -47,7 +47,8 @@ Gives a response
     'results': {
         'code_size': 20,
         'io': [{'id':0, 'time': 45, 'ok': true}, ... ],
-        'lint': 'Syntax error: ...',
+        'lint': {'ok', 'error':'Fix your indentation: ...'},
+        'prepare': {'ok': false, 'error':'Syntax error: ...'}
         ...
     }
 }
