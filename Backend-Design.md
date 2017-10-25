@@ -16,60 +16,72 @@ A submission is user submitted code, which is related to a user and an assignmen
     TODO: Do we really need this?
 -->
 
+## /login
+### GET: /login/ltu?ticket={ticket}
+    Auth: None
+    Usage: Get a refresh token (expiry: 24h), that is used for the /login/token endpoint.
+    Query Params: ticket: The ticket received from a successful login at https://weblogon.ltu.se/cas/login
+    Returns: { "refresh_token": *refresh_token* }
+### GET: /login/token?refresh={refresh_token}
+    Auth: None
+    Usage:
 ## /courses
 ### GET: /courses/{course_id}/users
-    Auth: CAS
+    Auth: JWT
     Usage: Get all users taking the specified course
 ### GET: /courses/{course_id}/submissions
-    Auth: CAS
+    Auth: JWT
     Usage: Get all submissions related to a course
 ### POST: /courses/{course_id}/submissions
-    Auth: CAS
+    Auth: JWT
     Usage: Post a submission to database and return its id
     TODO: Define POST parameters required
 ### GET: /courses/{course_id}/submissions/{submission_id}
-    Auth: CAS
+    Auth: JWT
     Usage: Get a specific submission from a course
 ### GET: /courses/{course_id}/tests/
-    Auth: CAS
+    Auth: JWT
     Usage: Gets all tests related to a course
 ### GET: /courses/{course_id}/tests/{test_id}
-    Auth: CAS
+    Auth: JWT
     Usage: Gets a specific test
 ## /users
 A user of the system
+### GET: /users/me
+    Auth: JWT
+    Usage: Get all information about yourself
 ### GET: /users?ids={ids}
-    Auth: CAS
+    Auth: JWT
     Usage: Get all specified users in ids.
     Query Params: ids: A comma-separated list of the User IDs.
 ### GET: /users/{user_id}
-    Auth: CAS
+    Auth: JWT
     Usage: Get a specific user
 ### DELETE: /users/{user_id}
-    Auth: CAS
+    Auth: JWT
     Usage: Delete a specific user
 ### POST: /users/register
-    Auth: CAS
+    Auth: JWT
     Usage: Create a user
     TODO: Define POST parameters required
 ### GET: /users/{user_id}/submissions
-    Auth: CAS
+    Auth: JWT
     Usage: Get all submissions of a specified user
     TODO: Do we really need this?
 ### GET: /users/{user_id}/courses
-    Auth: CAS
+    Auth: JWT
     Usage: Get all courses that the user is taking
 ### POST: /users/{user_id}/courses
-    Auth: CAS
+    Auth: JWT
     Usage: Register a user for a new course
     TODO: Define POST parameters required
 ### GET: /users/{user_id}/courses/{course_id}/submissions
-    Auth: CAS
+    Auth: JWT
     Usage: Get all submissions of a specified user from a specified course
 ## /test
 User code posted to this endpoint will be sent to the Tester server for testing.
 ### POST: /test
-    Auth: CAS
+    Auth: JWT
     Usage: Post code to test server and return result
     Content-Type: application/json
     Data Params: lang [string], code [string], test_id [string]
