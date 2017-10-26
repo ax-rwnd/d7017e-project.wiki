@@ -1,0 +1,1 @@
+In hindsight, we would have designed Tester differently. The manager would take on more responsibilities so that there's no need to run Node in the containers. Then managing the containers would be easier (no need to wait poll until the container responds to ping). 
