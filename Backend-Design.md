@@ -31,20 +31,24 @@ A submission is user submitted code, which is related to a user and an assignmen
 ### GET: /courses/{course_id}/users
     Auth: JWT
     Usage: Get all users taking the specified course
-### GET: /courses/{course_id}/submissions
+### GET: /courses/{course_id}/assignments
     Auth: JWT
-    Usage: Get all submissions related to a course
-### POST: /courses/{course_id}/submissions
+    Usage: Get all assignments related to a course
+### POST: /courses/{course_id}/assignments
     Auth: JWT
-    Usage: Post a submission to database and return its id
+    Usage: Post a assignment to database and return its id
     TODO: Define POST parameters required
-### GET: /courses/{course_id}/submissions/{submission_id}
+### GET: /courses/{course_id}/assignments/{assignment_id}
     Auth: JWT
-    Usage: Get a specific submission from a course
-### GET: /courses/{course_id}/tests/
+    Usage: Get a specific assignment from a course
+### PUT: /courses/{course_id}/assignments/{assignment_id}
+    Auth: JWT
+    Usage: Update a specific assignment from a course
+    TODO: Define POST parameters required
+### GET: /courses/{course_id}/assignments/{assignment_id}/tests/
     Auth: JWT
     Usage: Gets all tests related to a course
-### GET: /courses/{course_id}/tests/{test_id}
+### GET: /courses/{course_id}/assignments/{assignment_id}/tests/{test_id}
     Auth: JWT
     Usage: Gets a specific test
 ## /users
