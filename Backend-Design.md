@@ -25,14 +25,12 @@ A submission is user submitted code, which is related to a user and an assignmen
 
 ```
 {
-  
-  
-"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjU5ZjMzMjM2NDI0ZjBiMTNiNDIwOWI5MyIsImlhdCI6MTUwOTQ0Mjk1NSwiZXhwIjoxNTA5NDQzODU1fQ.eB2Yod5SQ3OASwPl2VFIUoPN7RzQX2DTrm1kchK4C24",
-    "token_type":"Bearer",
-    "scope":"",
-    "expires_in":900,
-  
-  "refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjU5ZjMzMjM2NDI0ZjBiMTNiNDIwOWI5MyIsImlhdCI6MTUwOTQ0Mjk1NSwiZXhwIjoxNTA5NTI5MzU1fQ.DZlVzyiI0oEXsTbNTTwWZQ95rl-NXRvBt15fDzTn1Qk"}
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjU5ZjMzMjM2NDI0ZjBiMTNiNDIwOWI5MyIsImlhdCI6MTUwOTQ0Mjk1NSwiZXhwIjoxNTA5NDQzODU1fQ.eB2Yod5SQ3OASwPl2VFIUoPN7RzQX2DTrm1kchK4C24",
+    "token_type": "Bearer",
+    "scope": "",
+    "expires_in": 900,
+    "refresh_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjU5ZjMzMjM2NDI0ZjBiMTNiNDIwOWI5MyIsImlhdCI6MTUwOTQ0Mjk1NSwiZXhwIjoxNTA5NTI5MzU1fQ.DZlVzyiI0oEXsTbNTTwWZQ95rl-NXRvBt15fDzTn1Qk"
+}
 ```
 ### GET: /login/token?refresh={refresh_token}
     Auth: None
