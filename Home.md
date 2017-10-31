@@ -8,6 +8,4 @@ Dev build statuses:
 
 * **Frontend build:** [![Build Status](http://130.240.5.119:8080/job/GPP-Frontend-Dev-CI/badge/icon)](http://130.240.5.119:8080/job/GPP-Frontend-Dev-CI/)
 
-Project.
-
 Vi följer följande coding convention: http://javascript.crockford.com/code.html
