@@ -15,7 +15,8 @@ Logging levels in winston and logger conform to the severity ordering specified 
 *   silly: 5
 
 ## Logging
-add the following line in the top of your code
+Add the following line in the top of your code
+
 `var logger = require('./logger');`
 
 Now you can log different levels by using for example
