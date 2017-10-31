@@ -21,8 +21,8 @@ A submission is user submitted code, which is related to a user and an assignmen
     Auth: None
     Usage: Get a refresh token (expiry: 24h), that is used for the /login/token endpoint.
     Query Params: ticket: The ticket received from a successful login at https://weblogon.ltu.se/cas/login
-    Returns: { "refresh_token": *JSON Web Token* }
 
+Example Response:
 ```
 {
     "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjU5ZjMzMjM2NDI0ZjBiMTNiNDIwOWI5MyIsImlhdCI6MTUwOTQ0Mjk1NSwiZXhwIjoxNTA5NDQzODU1fQ.eB2Yod5SQ3OASwPl2VFIUoPN7RzQX2DTrm1kchK4C24",
@@ -36,7 +36,7 @@ A submission is user submitted code, which is related to a user and an assignmen
     Auth: None
     Usage: Receive an api_key for use at all endpoints requiring JWT authentication.
     Query Params: refresh: The refresh token received in the /login/ltu endpoint.
-    Returns: { "api_key": *JSON Web Token* }
+    Returns: { "access_token": *JSON Web Token* }
 ## /courses
 ### GET: /courses/{course_id}/users
     Auth: JWT
