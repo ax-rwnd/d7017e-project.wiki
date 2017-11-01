@@ -14,3 +14,6 @@ Follow on-screen prompts. 'Common name' should be set to your domain, i.e. if wa
 Sign `server.csr` 
 
 ```$ openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt```
+
+# I want to use [some other CA]
+Figure it out yourself and then fill in details here.
