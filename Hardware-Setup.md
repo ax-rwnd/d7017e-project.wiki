@@ -1,3 +1,8 @@
+# Continuous Integration
+* Backend
+    * Prod            :8000
+    * Dev             :8001
+
 # Staging Machines
 * Common IP: 130.240.5.119
     * Tester SSH:     :2222
