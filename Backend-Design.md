@@ -38,6 +38,12 @@ Example Response:
     Query Params: refresh: The refresh token received in the /login/ltu endpoint.
     Returns: { "access_token": *JSON Web Token* }
 ## /courses
+### GET: /courses
+    Auth: JWT
+    Usage: Get all courses
+### GET: /courses/{course_id}
+    Auth: JWT
+    Usage: Get specific course
 ### GET: /courses/{course_id}/users
     Auth: JWT
     Usage: Get all users taking the specified course
