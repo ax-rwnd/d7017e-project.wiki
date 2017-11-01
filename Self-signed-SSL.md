@@ -15,5 +15,9 @@ Sign `server.csr`
 
 ```$ openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt```
 
+## Useful links
+* [nodejs + express](https://www.whatsthatlambda.com/nodejs/creating-an-https-server-with-nodejs-and-express)
+* [cert generation](https://www.akadia.com/services/ssh_test_certificate.html)
+
 # I want to use [some other CA]
 Figure it out yourself and then fill in details here.
