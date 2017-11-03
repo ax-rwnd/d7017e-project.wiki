@@ -1,6 +1,6 @@
 Välkommen till GPP (GPP is a Programming Project) wikin.
 
-Vi följer följande coding convention: http://javascript.crockford.com/code.html
+Vi följer följande coding convention: http://crockford.com/javascript/code
 
 # Installationsanvisningar
 Plattform för Ökat Lärande har byggts och testats på debian linux 9 (stretch) med node 8.6.0 och npm 5.3.0.
