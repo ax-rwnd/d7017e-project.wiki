@@ -39,8 +39,8 @@ Den version av MongoDB som använts är 3.2.11.
   1. (Optional) Starta backend i förgrunden: `node ./bin/www`
 
 ## Frontend
-Frontend är den komponent som slutanvändarna ser. Den bygger på AngularJS för
+Frontend är den komponent som slutanvändarna ser. Den bygger på AngularJS för UI och kontaktar backend för funktionalitet.
+
+AngularJS version 4.2.4 har använts här.
 
 **Frontend build:** [![Build Status](http://130.240.5.119:8080/job/GPP-Frontend-Dev-CI/badge/icon)](http://130.240.5.119:8080/job/GPP-Frontend-Dev-CI/)
-
-...
