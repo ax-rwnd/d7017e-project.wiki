@@ -44,7 +44,7 @@ Example Response:
 ### POST: /courses
     Auth: JWT
     Usage: Post a course to database and return its id
-### GET: /courses/{course_id}
+### GET: /courses/{course_id} &#10003;
     Auth: JWT
     Usage: Get specific course
 ### GET: /courses/{course_id}/users
@@ -72,14 +72,14 @@ Example Response:
     Usage: Gets a specific test
 ## /users
 A user of the system
-### GET: /users/me
+### GET: /users/me &#10003;
     Auth: JWT
     Usage: Get all information about yourself
 ### GET: /users?ids={ids}
     Auth: JWT
     Usage: Get all specified users in ids.
     Query Params: ids: A comma-separated list of the User IDs.
-### GET: /users/{user_id}
+### GET: /users/{user_id} &#10003;
     Auth: JWT
     Usage: Get a specific user
 ### DELETE: /users/{user_id}
@@ -93,7 +93,7 @@ A user of the system
     Auth: JWT
     Usage: Get all submissions of a specified user
     TODO: Do we really need this?
-### GET: /users/{user_id}/courses
+### GET: /users/{user_id}/courses &#10003;
     Auth: JWT
     Usage: Get all courses that the user is taking
 ### POST: /users/{user_id}/courses
