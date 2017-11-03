@@ -31,7 +31,8 @@ Den version av MongoDB som använts är 3.2.11.
 1. Klona hem repot: `git clone https://github.com/ax-rwnd/d7017e-project`
 2. Gå in i backend: `cd d7017e-project/Backend`
 3. Installera dependencies: `npm i`
-4. Starta backend daemon: `npm start`
+4. Ställ in databas IP/port i Backend/config/default och Backend/config/production. IP/port kan vara olika om man vill ha två olika databaser; exempelvis en för testning och en för skarpt läge. Detta bestäms genom NODE_ENV som production/development.
+5. Starta backend daemon: `npm start`.
   1. (Optional) Starta backend i förgrunden: `node ./bin/www`
 
 ## Frontend [![Build Status](http://130.240.5.119:8080/job/GPP-Frontend-Dev-CI/badge/icon)](http://130.240.5.119:8080/job/GPP-Frontend-Dev-CI/)
