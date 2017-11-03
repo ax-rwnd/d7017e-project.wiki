@@ -16,7 +16,7 @@ A submission is user submitted code, which is related to a user and an assignmen
     TODO: Do we really need this?
 -->
 
-## /login
+## /login &#10003;
 ### GET: /login/ltu?ticket={ticket}
     Auth: None
     Usage: Get a refresh token (expiry: 24h), that is used for the /login/token endpoint.
