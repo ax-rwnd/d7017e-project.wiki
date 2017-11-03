@@ -44,6 +44,9 @@ Example Response:
 ### POST: /courses
     Auth: JWT
     Usage: Post a course to database and return its id
+### GET: /courses/me &#10003;
+    Auth: JWT
+    Usage: Get my courses
 ### GET: /courses/{course_id} &#10003;
     Auth: JWT
     Usage: Get specific course
