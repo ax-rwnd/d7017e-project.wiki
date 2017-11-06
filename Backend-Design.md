@@ -130,3 +130,8 @@ Example response:
     ]
 }
 ```
+
+# API endpoints
+## /badge
+Badges 
+### POST: /badge
