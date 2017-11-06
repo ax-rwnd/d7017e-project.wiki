@@ -132,6 +132,8 @@ Example response:
 ```
 
 ## /features/badge
+General gamification badge.
+Database schema:
 ```
 //a general gamification badge
 var badgeSchema = new Schema({
@@ -162,6 +164,7 @@ Example input:
     Data Params: icon [string], title [string], description [string]
 
 ## /features/coursebadge
+Course-specific unlocks for a badge.
 Database schema:
 ```
 //a course-specific badge. Needs reference to a course, badge and goals that "unlocks" it.
