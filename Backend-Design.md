@@ -38,6 +38,18 @@ Example Response:
     Query Params: refresh: The refresh token received in the /login/ltu endpoint.
     Returns: { "access_token": *JSON Web Token* }
 ## /courses
+Database schema:
+```
+var courseSchema = new Schema({
+    name: {type: String, required: true},
+    description: {type: String, required: false},
+    hidden: { type: Boolean, required: true },  //public or private course
+    teachers: [{ type: Schema.Types.ObjectId, ref: 'User', required: false }],
+    students: [{ type: Schema.Types.ObjectId, ref: 'User', required: false }],
+    assignments: [{ type: Schema.Types.ObjectId, ref: 'Assignment', required: false }],
+    features: [{ type: Schema.Types.ObjectId, ref: 'Features', required: true }]    //progress, badges etc.
+});
+```
 ### GET: /courses
     Auth: JWT
     Usage: Get all courses
@@ -75,6 +87,7 @@ Example Response:
     Usage: Gets a specific test
 ## /users
 A user of the system
+
 Database schema:
 ```
 var userSchema = new Schema({
