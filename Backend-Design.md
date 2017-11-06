@@ -142,7 +142,8 @@ A general badge that can be referenced in CourseBadge.
 Example input:
 ```
 {
-    {'icon':'static/icons/badge1.png', 'title': 'Possimipible task', 'description': 'A mighty badge!'}
-        
+    'icon':'static/icons/badge1.png', 
+    'title': 'Possimipible task', 
+    'description': 'A mighty badge!'    
 }
 ```
