@@ -135,7 +135,7 @@ User code posted to this endpoint will be sent to the Tester server for testing.
     Auth: JWT
     Usage: Post code to test server and return result
     Content-Type: application/json
-    Data Params: string lang , string code, string assignment_id
+    Data Params: lang [string], code [string], assignment_id [string]
 Example request:
 ```
 {
@@ -210,11 +210,20 @@ var courseBadgeSchema = new Schema({
     Auth: JWT
     Usage: Save a coursebadge in the database
     Content-Type: application/json
-    Data Params: course_id [string], badge_id [string], goals [{badges: [[string]]}, ]
+    Data Params: course_id [string], badge_id [string], goals [object]
 Example input:
 ```
 {
-    'icon':'static/icons/badge1.png', 
-    'title':'Possimipible task', 
-    'description':'A mighty badge!'    
+    'course_id':'59f6f88b1ac36c0762eb46a9', 
+    'badge_id':'59ff02b9d86066321c71afce', 
+    'goals':{
+        "assignments": [
+            {
+                "code_size": 50,
+                "assignment": "59f8a2a81ac36c0762eb46ae",
+                "_id": "59ff2c7c84a2624417528ce1",
+                "tests": []
+            }
+        ]
+    }    
 }
