@@ -133,5 +133,5 @@ Example response:
 
 # API endpoints
 ## /badge
-Badges 
+A badge is a general badge that can be used 
 ### POST: /badge
