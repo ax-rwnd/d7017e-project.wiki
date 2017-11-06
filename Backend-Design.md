@@ -131,9 +131,9 @@ Example response:
 }
 ```
 
-## /badge
+## /features/badge
 A general badge that can be referenced in CourseBadge.
-### POST: /badge &#10003;
+### POST: /features/badge &#10003;
     Auth: JWT
     Usage: Save a badge in the database
     Content-Type: application/json
@@ -146,10 +146,11 @@ Example input:
     'description':'A mighty badge!'    
 }
 ```
-### GET: /badge/{badge_id} &#10003;
+### GET: /features/badge/{badge_id} &#10003;
     Auth: JWT
     Usage: Get a specific badge
-### PUT: /badge/{badge_id} &#10003;
+### PUT: /features/badge/{badge_id} &#10003;
     Auth: JWT
     Usage: Update a badge in the database
     Data Params: icon [string], title [string], description [string]
+
