@@ -143,7 +143,12 @@ Example input:
 ```
 {
     'icon':'static/icons/badge1.png', 
-    'title':'Possimipible task', 
-    'description':'A mighty badge!'    
+    'title':"Possimipible task", 
+    'description':"A mighty badge!"    
+}
+{
+    'lang':'python3',
+    'code':'print("hello world")',
+    'assignment_id':'2hausd7217308dh8xz98'
 }
 ```
