@@ -156,6 +156,7 @@ Example response:
 
 ## /features/badge
 A general gamification badge.
+
 Database schema:
 ```
 var badgeSchema = new Schema({
