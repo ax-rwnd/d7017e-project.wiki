@@ -138,3 +138,11 @@ A general badge that can be referenced in CourseBadge.
     Usage: Save a badge in the database
     Content-Type: application/json
     Data Params: icon [string], title [string], description [string]
+```
+Example input:
+```
+{
+    badge = {'icon':'static/icons/badge1.png', 'title': 'Possimipible task', 'description': 'A mighty badge!'},
+        
+}
+```
