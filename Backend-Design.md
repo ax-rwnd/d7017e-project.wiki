@@ -164,6 +164,7 @@ Example input:
 
 ## /features/coursebadge
 a course-specific badge. Needs reference to a course, badge and goals that "unlocks" it.
+
 Database schema:
 ```
 var courseBadgeSchema = new Schema({
