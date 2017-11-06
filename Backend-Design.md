@@ -154,3 +154,19 @@ Example input:
     Usage: Update a badge in the database
     Data Params: icon [string], title [string], description [string]
 
+## /features/coursebadge
+```
+var courseBadgeSchema = new Schema({
+    course_id: { type: Schema.Types.ObjectId, ref: 'Course', required: true},  
+    badge_id: { type: Schema.Types.ObjectId, ref: 'Badge', required: true},
+    goals: {    //Goals that "unlocks" the badge. This can be other badges, assignments, tests, etc.
+        badges: [{ type: Schema.Types.ObjectId, ref: 'Badge', required: false}],
+        assignments:
+        [{
+            assignment: { type: Schema.Types.ObjectId, ref: 'Assignment', required: true},
+            tests: [{ type: Schema.Types.ObjectId, ref: 'Test', required: false}],
+            code_size: Number
+        }]
+    }
+});
+```
