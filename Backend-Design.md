@@ -162,6 +162,7 @@ Example input:
     Data Params: icon [string], title [string], description [string]
 
 ## /features/coursebadge
+Database schema:
 ```
 //a course-specific badge. Needs reference to a course, badge and goals that "unlocks" it.
 var courseBadgeSchema = new Schema({
@@ -179,3 +180,15 @@ var courseBadgeSchema = new Schema({
     }
 });
 ```
+### POST: /features/coursebadge 
+    Auth: JWT
+    Usage: Save a coursebadge in the database
+    Content-Type: application/json
+    Data Params: course_id [string], badge_id [string], goals [{badges: [[string]]}, ]
+Example input:
+```
+{
+    'icon':'static/icons/badge1.png', 
+    'title':'Possimipible task', 
+    'description':'A mighty badge!'    
+}
