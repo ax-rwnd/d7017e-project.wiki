@@ -75,6 +75,16 @@ Example Response:
     Usage: Gets a specific test
 ## /users
 A user of the system
+Database schema:
+```
+var userSchema = new Schema({
+	username: {type: String, required: true},
+    email: {type: String, required: false},
+    admin: {type: Boolean, required: true},
+    courses: [{ type: Schema.Types.ObjectId, ref: 'Course', required: false}],
+    providers: [{type: String, required: true}] //LTU, KTH etc.
+});
+```
 ### GET: /users/me &#10003;
     Auth: JWT
     Usage: Get all information about yourself
