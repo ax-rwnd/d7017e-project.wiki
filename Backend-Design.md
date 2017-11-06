@@ -135,7 +135,7 @@ User code posted to this endpoint will be sent to the Tester server for testing.
     Auth: JWT
     Usage: Post code to test server and return result
     Content-Type: application/json
-    Data Params: lang [string], code [string], assignment_id [string]
+    Data Params: string lang , string code, string assignment_id
 Example request:
 ```
 {
