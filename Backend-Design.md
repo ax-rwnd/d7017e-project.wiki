@@ -112,13 +112,13 @@ User code posted to this endpoint will be sent to the Tester server for testing.
     Auth: JWT
     Usage: Post code to test server and return result
     Content-Type: application/json
-    Data Params: lang [string], code [string], test_id [string]
+    Data Params: lang [string], code [string], assignment_id [string]
 Example request:
 ```
 {
     'lang':'python3',
     'code':'print("hello world")',
-    'test_id':'2hausd7217308dh8xz98'
+    'assignment_id':'2hausd7217308dh8xz98'
 }
 ```
 Example response:
@@ -132,5 +132,9 @@ Example response:
 ```
 
 ## /badge
-A badge 
+A general badge that can be referenced in CourseBadge.
 ### POST: /badge
+    Auth: JWT
+    Usage: Save a badge in the database
+    Content-Type: application/json
+    Data Params: icon [string], title [string], description [string]
