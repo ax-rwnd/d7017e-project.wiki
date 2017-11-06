@@ -143,7 +143,7 @@ Example input:
 ```
 {
     'icon':'static/icons/badge1.png', 
-    'title': 'Possimipible task', 
-    'description': 'A mighty badge!'    
+    'title':'Possimipible task', 
+    'description':'A mighty badge!'    
 }
 ```
