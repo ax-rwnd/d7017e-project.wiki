@@ -132,7 +132,13 @@ Example response:
 ```
 
 ## /features/badge
-A general badge that can be referenced in CourseBadge.
+```
+var badgeSchema = new Schema({
+    icon: {type: String, required: true},   //path to an icon image file
+    title: {type: String, required: true},
+    description: {type: String, required: true}
+});
+```
 ### POST: /features/badge &#10003;
     Auth: JWT
     Usage: Save a badge in the database
