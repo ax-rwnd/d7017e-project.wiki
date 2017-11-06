@@ -133,7 +133,7 @@ Example response:
 
 ## /features/badge
 ```
-//a generic gamification badge
+//a general gamification badge
 var badgeSchema = new Schema({
     icon: {type: String, required: true},   //path to an icon image file
     title: {type: String, required: true},
