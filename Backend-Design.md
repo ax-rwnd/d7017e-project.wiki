@@ -85,6 +85,19 @@ var courseSchema = new Schema({
 ### GET: /courses/{course_id}/assignments/{assignment_id}/tests/{test_id}
     Auth: JWT
     Usage: Gets a specific test
+
+### POST: /courses/:course_id/assignments/:assignment_id/save
+    Auth: JWT
+    Usage: Save a code draft, so the user can keep the code he already has written.
+    Return example:
+```
+{
+    "_id": "5a047bf49a55cdc3ebda9e02",
+    "assignment": "59e47512d6bcdd1110d20f15",
+    "user": "5a01bc1f1ac36c0762eb46b8",
+    "code": "print('I saved this code')"
+}
+```
 ## /users
 A user of the system
 
