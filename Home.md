@@ -42,8 +42,8 @@ AngularJS version 4.2.4 har använts här.
 
 1. Klona hem repot: `git clone https://github.com/ax-rwnd/d7017e-project`
 2. Byt mapp till frontend: `cd d7017e-project/frontend`
-2. Peka om frontend till din backend: `sed -i "s/\(backend_ip: \)'.*'/\1'{din_backend}'/" src/environments/environment.prod.ts`
-3. Berätta var frontends globala ip ligger: `sed -i "s/\(frontend_ip: \)'.*'/\1'{din_frontend}'/" src/environments/environment.prod.ts`
+2. Peka om frontend till din backend: `sed -i "s/\(backend_ip: \)'.*'/\1'https://{din_backend}'/" src/environments/environment.prod.ts`
+3. Berätta var frontends globala ip ligger: `sed -i "s/\(frontend_ip: \)'.*'/\1'https://{din_frontend}'/" src/environments/environment.prod.ts`
 4. (Optional) Gör samma sak som 2,3 fast för `src/environments/environment.ts`
 5. Flytta- eller länka dina ssl-certifikat: `ln -s encryption/private.key.default encryption/private.key && ln -s encryption/server.crt.default encryption/server.crt`
 6. Starta servern: `ng serve --ssl 1 --ssl-cert ./encryption/server.crt --ssl-key ./encryption/private.key --live-reload false`
