@@ -157,8 +157,8 @@ Example response:
     ]
 }
 ```
-### POST: /courses/:course_id/assignments/:assignment_id/save
-    Auth: JWT
+### POST: /courses/:course_id/assignments/:assignment_id/save &#10003;
+    Auth: Access Token
     Usage: Save a code draft, so the user can keep the code he already has written.
     Return example:
 ```
@@ -166,7 +166,21 @@ Example response:
     "_id": "5a047bf49a55cdc3ebda9e02",
     "assignment": "59e47512d6bcdd1110d20f15",
     "user": "5a01bc1f1ac36c0762eb46b8",
-    "code": "print('I saved this code')"
+    "code": "print('I saved this code')",
+    "lang": "python3"
+}
+```
+### GET: /courses/:course_id/assignments/:assignment_id/draft &#10003;
+    Auth: Access Token
+    Usage: Retrieve the current draft for the assignment, will create and return a new draft if one doesn't exist.
+    Return example:
+```
+{
+    "_id": "5a047bf49a55cdc3ebda9e02",
+    "assignment": "59e47512d6bcdd1110d20f15",
+    "user": "5a01bc1f1ac36c0762eb46b8",
+    "code": "print('I saved this code')",
+    "lang": "python3"
 }
 ```
 ### GET: /courses/:course_id/enabled_features &#10003;
