@@ -15,8 +15,8 @@ Go to **features** and create a new feature with your user "_id", (click "New do
 ```
 save, copy the generated feature "_id" and continue to _Step 3_.
 
-### Step 3:
+#### Step 3:
 With the new feature "_id" go back to **courses** and now add the feature "_id" in the "features" list in the course you added you user "_id" before. Copy the "_id" for the course you want to add you to, save and continue to _Step 4_.
 
-### Step 4:
+#### Step 4:
 Go to **users**, find your user and add the course "_id" to the "courses" list. Save and you are done!
