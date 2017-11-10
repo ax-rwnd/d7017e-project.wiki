@@ -205,31 +205,6 @@ var userSchema = new Schema({
 ### GET: /users/{user_id}/courses/{course_id}/submissions
     Auth: JWT
     Usage: Get all submissions of a specified user from a specified course
-## /test
-User code posted to this endpoint will be sent to the Tester server for testing.
-### POST: /test
-    Auth: JWT
-    Usage: Post code to test server and return result
-    Content-Type: application/json
-    Data Params: lang [string], code [string], assignment_id [string]
-Example request:
-```
-{
-    'lang':'python3',
-    'code':'print("hello world")',
-    'assignment_id':'2hausd7217308dh8xz98'
-}
-```
-Example response:
-```
-{
-    'results': [
-        {'id':0, 'time': 45, 'ok': true},
-        ...
-    ]
-}
-```
-
 ## /features/badge
 A general gamification badge.
 
