@@ -39,7 +39,7 @@ Example Response:
     Returns: { "access_token": *JSON Web Token* }
 ## /tester
 endpoints to communicate with Tester
-### POST /tester/run
+### POST /tester/run &#10003;
    Auth: JWT
    Usage: Test a code submission by sending the code to Tester. User progress will also be updated in the database.
 Example request:
@@ -85,6 +85,11 @@ Example response:
     ]
 }
 ```
+### GET /tester/languages &#10003;
+   Auth: JWT
+   Usage: Get all supported languages
+
+
 ## /courses
 Database schema:
 ```
@@ -98,7 +103,7 @@ var courseSchema = new Schema({
     features: [{ type: Schema.Types.ObjectId, ref: 'Features', required: true }]    //progress, badges etc.
 });
 ```
-### GET: /courses
+### GET: /courses &#10003;
     Auth: JWT
     Usage: Get all courses
 ### POST: /courses
