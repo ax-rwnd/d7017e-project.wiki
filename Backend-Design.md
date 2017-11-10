@@ -37,6 +37,54 @@ Example Response:
     Usage: Receive an api_key for use at all endpoints requiring JWT authentication.
     Query Params: refresh: The refresh token received in the /login/ltu endpoint.
     Returns: { "access_token": *JSON Web Token* }
+## /tester
+endpoints to communicate with Tester
+### POST /tester/run
+   Auth: JWT
+   Usage: Test a code submission by sending the code to Tester. User progress will also be updated in the database.
+Example request:
+```
+{
+    "user_id":"5a0082aa25b7552970832188", 
+    "lang":"python3", 
+    "code":"print('hello world')",
+    "assignment_id": "59e47512d6bcdd1110d20f40"
+}
+```
+Example response:
+```
+{
+    "results": {
+        "io": [
+            {
+                "id": "59f8a1401ac36c0762eb46ab",
+                "ok": true,
+                "stderr": "",
+                "time": 43963401
+            }
+        ],
+        "prepare": "",
+        "code_size": 20,
+        "optional_tests": [],
+        "lint": "/tmp/tmp-21o8DmCUxNf5AN.tmp:1:21: W292 no newline at end of file\n"
+    },
+    "user_id": "5a0082aa25b7552970832188",
+    "assignment_id": "59e47512d6bcdd1110d20f40",
+    "course_id": "59f6f88b1ac36c0762eb46a9",
+    "passed": true,
+    "features": [
+        {
+            "badges": []
+        },
+        {
+            "progress": {
+                "total": 4,
+                "completed": 0
+            }
+        }
+    ]
+}
+```
 ## /courses
 Database schema:
 ```
