@@ -161,7 +161,7 @@ var courseSchema = new Schema({
     "code": "print('I saved this code')"
 }
 ```
-### GET: /courses/:course_id/enabled_features
+### GET: /courses/:course_id/enabled_features &#10003;
    Auth: JWT
    Usage: Get the enabled features for a specific course
 ## /users
