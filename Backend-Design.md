@@ -88,7 +88,17 @@ Example response:
 ### GET /tester/languages &#10003;
    Auth: JWT
    Usage: Get all supported languages
-
+Example response:
+```
+{
+    "languages": [
+        "python27",
+        "python3",
+        "java",
+        "c"
+    ]
+}
+```
 
 ## /courses
 Database schema:
