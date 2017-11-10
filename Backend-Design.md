@@ -105,6 +105,7 @@ var courseSchema = new Schema({
 ### POST /courses/{course_id}/assignments/{assignment_id}/submit &#10003;
    Auth: JWT
    Usage: Test a code submission by sending the code to Tester. User progress will also be updated in the database.
+
 Example request:
 ```
 {
