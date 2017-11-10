@@ -48,7 +48,7 @@ Example Response:
 ## /tester
 endpoints to communicate with Tester
 ### GET /tester/languages &#10003;
-   Auth: JWT
+   Auth: Access Token
    Usage: Get all supported languages
 Example response:
 ```
@@ -76,42 +76,42 @@ var courseSchema = new Schema({
 });
 ```
 ### GET: /courses &#10003;
-    Auth: JWT
+    Auth: Access Token
     Usage: Get all courses
 ### POST: /courses
-    Auth: JWT
+    Auth: Access Token
     Usage: Post a course to database and return its id
 ### GET: /courses/me &#10003;
-    Auth: JWT
+    Auth: Access Token
     Usage: Get my courses
 ### GET: /courses/{course_id} &#10003;
-    Auth: JWT
+    Auth: Access Token
     Usage: Get specific course
 ### GET: /courses/{course_id}/users
-    Auth: JWT
+    Auth: Access Token
     Usage: Get all users taking the specified course
 ### GET: /courses/{course_id}/assignments
-    Auth: JWT
+    Auth: Access Token
     Usage: Get all assignments related to a course
 ### POST: /courses/{course_id}/assignments
-    Auth: JWT
+    Auth: Access Token
     Usage: Post a assignment to database and return its id
     TODO: Define POST parameters required
 ### GET: /courses/{course_id}/assignments/{assignment_id}
-    Auth: JWT
+    Auth: Access Token
     Usage: Get a specific assignment from a course
 ### PUT: /courses/{course_id}/assignments/{assignment_id}
-    Auth: JWT
+    Auth: Access Token
     Usage: Update a specific assignment from a course
     TODO: Define POST parameters required
 ### GET: /courses/{course_id}/assignments/{assignment_id}/tests/
-    Auth: JWT
+    Auth: Access Token
     Usage: Gets all tests related to a course
 ### GET: /courses/{course_id}/assignments/{assignment_id}/tests/{test_id}
-    Auth: JWT
+    Auth: Access Token
     Usage: Gets a specific test
 ### POST /courses/{course_id}/assignments/{assignment_id}/submit &#10003;
-   Auth: JWT
+   Auth: Access Token
    Usage: Test a code submission by sending the code to Tester. User progress will also be updated in the database.
 
 Example request:
@@ -184,7 +184,7 @@ Example response:
 }
 ```
 ### GET: /courses/:course_id/enabled_features &#10003;
-   Auth: JWT
+   Auth: Access Token
    Usage: Get the enabled features for a specific course
 ## /users
 A user of the system
@@ -200,35 +200,35 @@ var userSchema = new Schema({
 });
 ```
 ### GET: /users/me &#10003;
-    Auth: JWT
+    Auth: Access Token
     Usage: Get all information about yourself
-### GET: /users?ids={ids}
-    Auth: JWT
+### GET: /users?ids={ids} &#10003;
+    Auth: Access Token
     Usage: Get all specified users in ids.
     Query Params: ids: A comma-separated list of the User IDs.
 ### GET: /users/{user_id} &#10003;
-    Auth: JWT
+    Auth: Access Token
     Usage: Get a specific user
-### DELETE: /users/{user_id}
-    Auth: JWT
+### DELETE: /users/{user_id} &#10003;
+    Auth: Admin Access Token
     Usage: Delete a specific user
 ### POST: /users/register
-    Auth: JWT
+    Auth: Access Token
     Usage: Create a user
     TODO: Define POST parameters required
 ### GET: /users/{user_id}/submissions
-    Auth: JWT
+    Auth: Access Token
     Usage: Get all submissions of a specified user
     TODO: Do we really need this?
 ### GET: /users/{user_id}/courses &#10003;
-    Auth: JWT
+    Auth: Access Token
     Usage: Get all courses that the user is taking
 ### POST: /users/{user_id}/courses
-    Auth: JWT
+    Auth: Access Token
     Usage: Register a user for a new course
     TODO: Define POST parameters required
 ### GET: /users/{user_id}/courses/{course_id}/submissions
-    Auth: JWT
+    Auth: Access Token
     Usage: Get all submissions of a specified user from a specified course
 ## /features/badge
 A general gamification badge.
@@ -242,7 +242,7 @@ var badgeSchema = new Schema({
 });
 ```
 ### POST: /features/badge &#10003;
-    Auth: JWT
+    Auth: Access Token
     Usage: Save a badge in the database
     Content-Type: application/json
     Data Params: icon [string], title [string], description [string]
@@ -255,10 +255,10 @@ Example input:
 }
 ```
 ### GET: /features/badge/{badge_id} &#10003;
-    Auth: JWT
+    Auth: Access Token
     Usage: Get a specific badge
 ### PUT: /features/badge/{badge_id} &#10003;
-    Auth: JWT
+    Auth: Access Token
     Usage: Update a badge in the database
     Data Params: icon [string], title [string], description [string]
 
@@ -283,7 +283,7 @@ var courseBadgeSchema = new Schema({
 });
 ```
 ### POST: /features/coursebadge 
-    Auth: JWT
+    Auth: Access Token
     Usage: Save a coursebadge in the database
     Content-Type: application/json
     Data Params: course_id [string], badge_id [string], goals [object]
@@ -304,6 +304,6 @@ Example input:
     }    
 }
 ### GET: /features/{course_id}
-    AUTH: JWT
+    AUTH: Access Token
     Usage: Get all features for a course
     
