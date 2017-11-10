@@ -160,7 +160,9 @@ Example response:
 ### POST: /courses/:course_id/assignments/:assignment_id/save &#10003;
     Auth: Access Token
     Usage: Save a code draft, so the user can keep the code he already has written.
-Return example:
+    Post params: code - The written code that you want to save.
+                 lang - The programming language used.
+Example Response:
 ```
 {
     "_id": "5a047bf49a55cdc3ebda9e02",
@@ -173,7 +175,7 @@ Return example:
 ### GET: /courses/:course_id/assignments/:assignment_id/draft &#10003;
     Auth: Access Token
     Usage: Retrieve the current draft for the assignment, will create and return a new draft if one doesn't exist.
-Return example:
+Example Response:
 ```
 {
     "_id": "5a047bf49a55cdc3ebda9e02",
