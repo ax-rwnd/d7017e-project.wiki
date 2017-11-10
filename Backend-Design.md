@@ -17,26 +17,34 @@ A submission is user submitted code, which is related to a user and an assignmen
 -->
 
 ## /login 
-### GET: /login/ltu?ticket={ticket}
+### GET: /login/ltu?ticket={ticket}&service={service} &#10003;
     Auth: None
     Usage: Get a refresh token (expiry: 24h), that is used for the /login/token endpoint.
     Query Params: ticket: The ticket received from a successful login at https://weblogon.ltu.se/cas/login
+                  service: The same service used to get the ticket
 
 Example Response:
 ```
 {
     "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjU5ZjMzMjM2NDI0ZjBiMTNiNDIwOWI5MyIsImlhdCI6MTUwOTQ0Mjk1NSwiZXhwIjoxNTA5NDQzODU1fQ.eB2Yod5SQ3OASwPl2VFIUoPN7RzQX2DTrm1kchK4C24",
     "token_type": "Bearer",
-    "scope": "",
-    "expires_in": 900,
-    "refresh_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjU5ZjMzMjM2NDI0ZjBiMTNiNDIwOWI5MyIsImlhdCI6MTUwOTQ0Mjk1NSwiZXhwIjoxNTA5NTI5MzU1fQ.DZlVzyiI0oEXsTbNTTwWZQ95rl-NXRvBt15fDzTn1Qk"
+    "access_expires_in": 900,
+    "refresh_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjU5ZjMzMjM2NDI0ZjBiMTNiNDIwOWI5MyIsImlhdCI6MTUwOTQ0Mjk1NSwiZXhwIjoxNTA5NTI5MzU1fQ.DZlVzyiI0oEXsTbNTTwWZQ95rl-NXRvBt15fDzTn1Qk",
+    "refresh_expires_in": 86400
 }
 ```
-### GET: /login/token?refresh={refresh_token}
-    Auth: None
+### GET: /login/accesstoken &#10003;
+    Auth: Refresh Token
     Usage: Receive an api_key for use at all endpoints requiring JWT authentication.
-    Query Params: refresh: The refresh token received in the /login/ltu endpoint.
-    Returns: { "access_token": *JSON Web Token* }
+Example Response:
+```
+{
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjU5ZjMzMjM2NDI0ZjBiMTNiNDIwOWI5MyIsImlhdCI6MTUwOTQ0Mjk1NSwiZXhwIjoxNTA5NDQzODU1fQ.eB2Yod5SQ3OASwPl2VFIUoPN7RzQX2DTrm1kchK4C24",
+    "token_type": "Bearer",
+    "expires_in": 900,
+    "refresh_token": 
+}
+```
 ## /tester
 endpoints to communicate with Tester
 ### GET /tester/languages &#10003;
