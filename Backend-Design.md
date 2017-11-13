@@ -78,7 +78,7 @@ var courseSchema = new Schema({
 ### GET: /courses &#10003;
     Auth: Access Token
     Usage: Get all courses
-### POST: /courses
+### POST: /courses &#10003;
     Auth: Access Token
     Usage: Post a course to database and return its id
 ### GET: /courses/me &#10003;
