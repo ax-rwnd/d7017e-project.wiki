@@ -305,7 +305,14 @@ Example input:
         ]
     }    
 }
-### GET: /features/{course_id}
+
+## /features/features
+
+### GET: /features/features/{course_id}
     AUTH: Access Token
     Usage: Get all features for a course
+
+### GET: /features/features/{course_id}/{user_id}
+    AUTH: Access Token
+    Usage: Get all features for a user in a course
     
