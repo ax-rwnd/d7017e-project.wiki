@@ -110,6 +110,9 @@ var courseSchema = new Schema({
 ### GET: /courses/{course_id}/assignments/{assignment_id}/tests/
     Auth: Access Token
     Usage: Gets all tests related to an assignment
+### POST: /courses/{course_id}/assignments/{assignment_id}/tests/ &#10003;
+    Auth: Access Token
+    Usage: Post a test for a specified assignment to the database
 ### GET: /courses/{course_id}/assignments/{assignment_id}/tests/{test_id} &#10003;
     Auth: Access Token
     Usage: Gets a specific test
