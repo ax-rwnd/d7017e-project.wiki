@@ -15,9 +15,10 @@
 
 # MongoDB
 * Common IP: 130.240.5.132
-    * SSH:    :22
-    * MongoDB-dev: :27018
-    * MongoDB-prod: :27019
+    * Host SSH:       :22
+    * Mongo SSH:      :2222 
+    * MongoDB-dev:    :27018
+    * MongoDB-prod:   :27019
     
 # Load Balancer
 * Common IP: 130.240.5.118
