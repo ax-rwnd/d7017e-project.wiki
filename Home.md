@@ -11,15 +11,14 @@ Tester består av två komponenter: manager och runner. Manager är den del som 
 
 Tester har byggts och testats med docker 17.09-ce.
 
-1. Klona hem repot: `git clone https://github.com/ax-rwnd/d7017e-project`
-2. Gå in i tester: `cd d7017e-project/tester`
-  1. Installera dependencies för manager: `npm i`
-  2. Gå in i runner: `cd runner`
-  3. Installera dependencies för runner: `npm i`
-3. (Optional) Välj bland tillgängliga språk genom att lägga till/ta bort dependecies i filen Makefile, exempelvis väljer raden `all: python27 python3 java c #haskell` språken Python 2.7, Python 3, Java och C, men inte Haskell. Ändrar du inte dessa kommer du få de språk som utgivarna själva valt.
-4. Kör Makefile: `make`
-5. (Optional) Gör inställningar för tester i `config/default.js`, där kan allehanda detaljer gällande bland annat kölängd och portar ställas in.
-6. Starta manager (du står nu i d7017e-project/tester/): `node server.js {PORT}`
+1. Clone the repo: `git clone https://github.com/ax-rwnd/d7017e-project`
+2. Change directory to the Manager folder: `cd d7017e-project/tester`
+3. Install the dependencies for the Manager: `npm i`
+4. (Optional) Select languages by adding/removing dependencies in `Makefile`. For instance the line `all: python27 python3 java c #haskell` selects the languages Python 2.7, Python 3, Java, C, but not Haskell (since it's commented out).
+5. Run the Makefile: `make`
+6. (Optional) Set preferences for Runner in `config/default.js`. There, things like queue lengths and ports may be configured.
+7. Move back up to manager: `cd ..`
+8. Start Manager: `node server.js {PORT}`
 
 ## Backend [![Build Status](http://130.240.5.119:8080/job/GPP-Backend-Dev-CI/badge/icon)](http://130.240.5.119:8080/job/GPP-Backend-Dev-CI/)
 
