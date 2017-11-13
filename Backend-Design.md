@@ -87,17 +87,20 @@ var courseSchema = new Schema({
 ### GET: /courses/{course_id} &#10003;
     Auth: Access Token
     Usage: Get specific course
-### GET: /courses/{course_id}/users
+### GET: /courses/{course_id}/students &#10003;
     Auth: Access Token
-    Usage: Get all users taking the specified course
-### GET: /courses/{course_id}/assignments
+    Usage: Get all students taking the specified course
+### GET: /courses/{course_id}/teachers &#10003;
+    Auth: Access Token
+    Usage: Get all teachers for the specified course
+### GET: /courses/{course_id}/assignments &#10003;
     Auth: Access Token
     Usage: Get all assignments related to a course
-### POST: /courses/{course_id}/assignments
+### POST: /courses/{course_id}/assignments &#10003;
     Auth: Access Token
     Usage: Post a assignment to database and return its id
     TODO: Define POST parameters required
-### GET: /courses/{course_id}/assignments/{assignment_id}
+### GET: /courses/{course_id}/assignments/{assignment_id} &#10003;
     Auth: Access Token
     Usage: Get a specific assignment from a course
 ### PUT: /courses/{course_id}/assignments/{assignment_id}
@@ -106,8 +109,8 @@ var courseSchema = new Schema({
     TODO: Define POST parameters required
 ### GET: /courses/{course_id}/assignments/{assignment_id}/tests/
     Auth: Access Token
-    Usage: Gets all tests related to a course
-### GET: /courses/{course_id}/assignments/{assignment_id}/tests/{test_id}
+    Usage: Gets all tests related to an assignment
+### GET: /courses/{course_id}/assignments/{assignment_id}/tests/{test_id} &#10003;
     Auth: Access Token
     Usage: Gets a specific test
 ### POST /courses/{course_id}/assignments/{assignment_id}/submit &#10003;
