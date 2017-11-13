@@ -315,5 +315,5 @@ Example input:
 
 ### GET: /features/features/{course_id}/{user_id}
     AUTH: Access Token
-    Usage: Get all features for a user in a course
+    Usage: Get features for a user in a course
     
