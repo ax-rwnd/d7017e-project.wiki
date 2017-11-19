@@ -1,7 +1,7 @@
 # Continuous Integration
 * Backend
-    * Prod            :8000
-    * Dev             :8001
+    * Prod            :18000
+    * Dev             :18001
 
 # Staging Machines
 * Common IP: 130.240.5.119
