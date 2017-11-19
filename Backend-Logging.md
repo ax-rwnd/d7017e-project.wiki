@@ -7,15 +7,16 @@ Winston and logger uses levels to identify what type of information a log contai
 
 Logging levels in winston and logger conform to the severity ordering specified by RFC5424: severity of all levels is assumed to be numerically ascending from most important to least important.
 
-*   error: 0
-*   warn: 1
-*   info: 2
-*   verbose: 3
-*   debug: 4
-*   silly: 5
+* serverError: 0
+* error: 1
+* warn: 2
+* info: 3
+* verbose: 4
+* debug: 5
+* silly: 6 
 
 ## Logging
-Add the following line in the top of your code
+Add the following line in the top of your code (depends on your relative path)
 
 `var logger = require('./logger');`
 
