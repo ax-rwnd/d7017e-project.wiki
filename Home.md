@@ -35,9 +35,9 @@ Den version av MongoDB som använts är 3.2.11.
   1. (Optional) Starta backend i förgrunden: `node ./bin/www`
 
 ## Frontend [![Build Status](http://130.240.5.119:8080/job/GPP-Frontend-Dev-CI/badge/icon)](http://130.240.5.119:8080/job/GPP-Frontend-Dev-CI/)
-Frontend är den komponent som slutanvändarna ser. Den bygger på AngularJS för UI och kontaktar backend för funktionalitet.
+Frontend är den komponent som slutanvändarna ser. Den bygger på Angular för UI och kontaktar backend för funktionalitet.
 
-AngularJS version 4.2.4 har använts här.
+Angular version 4.2.4 har använts här.
 
 1. Klona hem repot: `git clone https://github.com/ax-rwnd/d7017e-project`
 2. Byt mapp till frontend: `cd d7017e-project/frontend`
