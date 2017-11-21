@@ -1,4 +1,4 @@
-## NOTE: This documentation is deprecated. The current documentation resides [here. (within eduroam)](https://130.240.5.119:8000/docs/) and is being edited [here.] (https://app.swaggerhub.com/apis/oribabky/gppz/1.0.0#/)
+## NOTE: This documentation is deprecated. The current documentation resides [here. (within eduroam)](https://130.240.5.119:8000/docs/) and is being edited [here.](https://app.swaggerhub.com/apis/oribabky/gppz/1.0.0#/)
 * The backend will manage
     * Authentication and authorization through CAS
     * Code samples from users that are coupled with tests from DB
