@@ -90,10 +90,13 @@ var courseSchema = new Schema({
     Usage: Get specific course
 ### PUT: /courses/{course_id} &#10003;
     Auth: Access Token
-    Usage: Update specific course.
-           Fields that can be updated are: 
-               ```course_code, name, description, hidden, autojoin, enabled_features.```
-           All fields are optional in the request body, and only provided fields will be updated.
+    Usage: Update specific course
+
+Fields that can be updated are: 
+```
+course_code, name, description, hidden, autojoin, enabled_features
+```
+All fields are optional in the request body, and only provided fields will be updated.
 
 Example request:
 ```
