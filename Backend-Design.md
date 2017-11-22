@@ -88,6 +88,29 @@ var courseSchema = new Schema({
 ### GET: /courses/{course_id} &#10003;
     Auth: Access Token
     Usage: Get specific course
+### PUT: /courses/{course_id} &#10003;
+    Auth: Access Token
+    Usage: Update specific course. Fields that can be updated are: course_code, name, description, hidden, autojoin, enabled_features. All fields are optional in the request body, and only provided fields will be updated.
+    Example request:
+    ```
+    {
+    "name": "New name", 
+    "description": "New description", 
+    "hidden": false,
+    "enabled_features": {
+        "badges": false,
+        "progressbar": true
+        }
+    }
+    ```
+    Example response:
+    ```
+    {
+    "ok": 1
+    "nModofied": 1
+    "n": 1
+    }
+    ```
 ### GET: /courses/{course_id}/students &#10003;
     Auth: Access Token
     Usage: Get all students taking the specified course
