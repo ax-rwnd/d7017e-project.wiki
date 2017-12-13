@@ -2,6 +2,10 @@
 
 Nedan visas exempel på hur koden för ett program som ska skriva ut "hello world!" kan se ut i de olika språk som platformen har stöd för.
 
+## C
+
+
+
 ## Java
 ```
 public class main { 
@@ -13,3 +17,15 @@ public class main {
 }
 
 ```
+
+## Python27
+
+```
+print "hello world"
+```
+
+## Python3
+```
+print("hello world")
+```
+
