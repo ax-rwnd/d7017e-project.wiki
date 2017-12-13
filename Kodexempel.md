@@ -3,8 +3,14 @@
 Nedan visas exempel på hur koden för ett program som ska skriva ut "hello world!" kan se ut i de olika språk som platformen har stöd för.
 
 ## C
+```
+#include<stdio.h>
 
-
+int main()
+{
+    printf("hello world!\n");
+}
+```
 
 ## Java
 ```
