@@ -1,6 +1,6 @@
 # Kodexempel
 
-Nedan visas exempel på hur koden för ett program som ska skriva ut "hello world!" kan se ut i de olika språk som platformen har stöd för
+Nedan visas exempel på hur koden för ett program som ska skriva ut "hello world!" kan se ut i de olika språk som platformen har stöd för.
 
 ## Java
 ```
@@ -11,4 +11,5 @@ public class main {
     }
     
 }
+
 ```
